@@ -181,6 +181,9 @@
   window.BTSID = {
     bloqueDepot: function(mid, kind){
       if (!ME || ME.depot) return false;
+      // vrai site : on ouvre directement le dossier Drive (la modale ne sert que si l'ouverture est bloquée)
+      var u = driveUrl();
+      if (u) { var w = null; try { w = window.open(u, '_blank'); if (w) w.opener = null; } catch(e) {} if (w) return true; }
       obsModal(mid, kind); return true;
     }
   };
