@@ -1,17 +1,18 @@
-/* ================= Identification (compte Claude) =================
+/* ================= Identification (compte du site, Supabase) =================
    Modèle C : écran d'accueil à l'ouverture + Modèle B : profil en bas de la barre latérale.
    Les droits réels sont fixés par le menu « Partager » (Propriétaire / Éditeur / Observateur) :
    ce fichier ne fait que les afficher et adapter le site (dépôt → lien Drive pour un Observateur). */
 (function(){
   'use strict';
   (function(){ var st = document.createElement('style'); st.id = 'btsid-css'; st.textContent = ".idav{position:relative;width:34px;height:34px;border-radius:50%;flex:none;overflow:hidden;background:var(--ac,#FF7A2F);box-shadow:0 0 0 2px rgba(255,255,255,.2),0 0 16px -4px var(--ac,#FF7A2F)}\n.idav img{width:100%;height:100%;object-fit:cover;display:block}\n.idav.big{width:84px;height:84px;box-shadow:0 0 0 3px rgba(255,255,255,.22),0 0 40px -6px var(--ac,#FF7A2F)}\n.idb{display:inline-flex;align-items:center;gap:4px;height:24px;padding:0 10px;border-radius:999px;font-size:12px;font-weight:700;white-space:nowrap;border:1px solid}\n.idb.own{color:#FFD46B;background:rgba(255,196,60,.14);border-color:rgba(255,196,60,.45)}\n.idb.edi{color:#8EC5FF;background:rgba(80,160,255,.14);border-color:rgba(80,160,255,.45)}\n.idb.obs{color:#C9D1DC;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25)}\n.idb.lg{height:32px;padding:0 16px;font-size:15px}\n/* \u00e9cran d'accueil */\n.idwel{position:fixed;inset:0;z-index:150;display:grid;place-items:center;padding:20px;background:rgba(4,6,9,.6);opacity:0;transition:opacity .35s ease}\n.idwel.on{opacity:1}\n.idwel.off{opacity:0;transition-duration:.32s}\n.idwel-c{width:min(460px,100%);padding:30px 28px 22px;border-radius:30px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px;\n  background:linear-gradient(160deg,rgba(255,122,47,.24),rgba(13,17,24,.95) 55%);border:1px solid rgba(255,255,255,.2);box-shadow:inset 0 1px 0 rgba(255,255,255,.15),0 30px 70px -20px rgba(0,0,0,.9);\n  transform:translate3d(0,18px,0) scale(.94);opacity:0;transition:transform .55s cubic-bezier(.34,1.45,.5,1),opacity .35s ease}\n.idwel.on .idwel-c{transform:none;opacity:1}\n.idwel.off .idwel-c{transform:translate3d(0,-10px,0) scale(.97);opacity:0;transition:transform .3s ease,opacity .25s ease}\n.idwel-c h1{font-size:30px;margin:0}\n.idwel-g{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;margin:6px 0 4px}\n.idwel-g div{display:flex;align-items:center;gap:8px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font-size:13px;font-weight:600;text-align:left}\n.idwel-g span{flex:1}\n.idwel-g i{font-style:normal;font-weight:800;font-size:12px;white-space:nowrap}\n.idwel-g .y i{color:var(--ok,#4FD67A)}\n.idwel-g .n{opacity:.7}\n.idwel-g .n i{color:var(--muted,#A3ABB8)}\n.idwel-c .btn{min-width:180px;justify-content:center}\n.idwel-s{margin:0;font-size:12px;color:var(--muted,#A3ABB8)}\n/* profil dans la barre lat\u00e9rale */\n.idrail{display:none}\n@media (max-width:899px){\n  .idrail{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:54px;min-width:54px;padding:4px 6px;border:0;border-radius:22px;background:none;color:#E1E5EB;font:inherit;cursor:pointer;flex:none;position:relative;z-index:1}\n  .idrail .idav{width:26px;height:26px}\n  .idrail .lab{display:block;max-width:58px}\n  .idrail .lab b{display:block;font-size:11px;font-weight:600;line-height:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}\n  .idrail .lab small{display:none}\n  .idrail[aria-expanded=true]{background:rgba(255,255,255,.12)}\n  .rail:has(#idrail) a{min-width:62px !important;padding:4px 7px !important}\n  .idpop{width:min(310px,calc(100vw - 16px));transform:translate3d(0,10px,0) scale(.96);transform-origin:center bottom}\n}\n@media (min-width:900px){\n  .idrail{display:flex;align-items:center;gap:14px;width:100%;height:56px;min-height:56px;margin-top:auto;padding:0 0 0 7px;border:0;border-top:1px solid rgba(255,255,255,.12);border-radius:0 0 24px 24px;background:none;color:inherit;font:inherit;cursor:pointer;text-align:left;flex:none;position:relative;z-index:1}\n  .idrail:hover .idav{box-shadow:0 0 0 2px rgba(255,255,255,.45),0 0 18px -2px var(--ac,#FF7A2F)}\n  .idrail .lab{display:flex;flex-direction:column;line-height:1.15;min-width:0}\n  .idrail .lab b{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}\n  .idrail .lab small{font-size:11px;font-weight:700;white-space:nowrap}\n  .idrail .lab small.own{color:#FFD46B}.idrail .lab small.edi{color:#8EC5FF}.idrail .lab small.obs{color:#C9D1DC}\n}\n.idpop{position:fixed;z-index:120;width:310px;padding:16px;border-radius:20px;background:rgba(13,17,24,.96);border:1px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 24px 50px -20px rgba(0,0,0,.9);\n  opacity:0;transform:translate3d(-10px,0,0) scale(.96);transform-origin:left bottom;transition:opacity .22s ease,transform .4s cubic-bezier(.34,1.45,.5,1)}\n.idpop.on{opacity:1;transform:none}\n.idpop-h{display:flex;gap:12px;align-items:center;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.1)}\n.idpop-h b{display:block;font-family:var(--font-display);font-size:17px}\n.idpop-h span{font-size:12px;color:var(--muted,#A3ABB8)}\n.idpop-r{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 8px;font-size:13px;color:var(--muted,#A3ABB8)}\n.idlist{list-style:none;margin:0;padding:0;display:grid;gap:6px}\n.idlist li{display:flex;gap:8px;font-size:13px;line-height:1.35;padding:7px 10px;border-radius:10px;background:rgba(255,255,255,.04)}\n.idlist li.n{color:var(--muted,#A3ABB8)}\n.idlist b{flex:none}\n.idpop-n{margin:12px 0 0;padding:10px 12px;border-radius:12px;font-size:12.5px;line-height:1.4;color:#FFC79A;background:rgba(255,122,47,.10);border:1px solid rgba(255,122,47,.3)}\n.idlink{display:block;margin-top:12px;padding:10px 12px;border-radius:12px;font-size:13px;font-weight:700;color:#8EC5FF;background:rgba(80,160,255,.12);border:1px solid rgba(80,160,255,.35);text-decoration:none}\n/* Observateur : d\u00e9p\u00f4t */\n.obs-box{margin-top:14px;padding:14px;border-radius:16px;background:rgba(255,255,255,.05);border:1px dashed rgba(255,255,255,.25)}\n.obs-t{margin:0 0 12px;font-size:14px}\n.obs-drive{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;text-decoration:none;color:inherit;background:linear-gradient(120deg,rgba(66,133,244,.22),rgba(255,255,255,.04));border:1px solid rgba(110,160,255,.45)}\n.obs-drive .dico{font-size:26px}\n.obs-drive b{display:block;font-size:14px}\n.obs-drive small{display:block;font-size:12px;color:var(--muted,#A3ABB8)}\n.obs-drive .go{margin-left:auto;font-size:22px;color:#8EC5FF}\n.obs-n{margin:10px 0 0;font-size:12px;color:var(--muted,#A3ABB8)}\n.obs-save{margin-top:12px;padding:10px 12px;border-radius:12px;font-size:13px;background:rgba(255,181,71,.10);border:1px solid rgba(255,181,71,.35)}\n@media (prefers-reduced-motion:reduce){ .idwel,.idwel-c,.idpop{transition:none} }\n"; document.head.appendChild(st); })();
+  (function(){ var st = document.createElement('style'); st.textContent = '.idout{display:block;width:100%;margin-top:10px;height:40px;border-radius:12px;border:1px solid rgba(255,107,107,.45);background:rgba(255,107,107,.10);color:#FFB3B3;font:inherit;font-size:13px;font-weight:700;cursor:pointer}.idout:hover{background:rgba(255,107,107,.18)}'; document.head.appendChild(st); })();
   var ME = null;          // { nom, avatar, couleur, role: 'own'|'edi'|'obs', depot, enLigne }
   var pop = null;
 
   var ROLES = {
-    own: { label: 'Propriétaire', ico: '👑' },
+    own: { label: 'Admin', ico: '👑' },
     edi: { label: 'Éditeur', ico: '✏️' },
-    obs: { label: 'Observateur', ico: '👀' }
+    obs: { label: 'Élève', ico: '🎓' }
   };
 
   function el(tag, cls, txt){ var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
@@ -30,15 +31,15 @@
     var r = ME.role;
     return [
       { ico: '👀', t: 'Voir les cours', ok: true },
-      { ico: '📤', t: 'Déposer', ok: ME.depot, alt: driveUrl() ? 'via Drive' : '' },
+      { ico: '📤', t: 'Déposer', ok: ME.depot, alt: driveUrl() ? 'via Drive' : 'via Gaétan' },
       { ico: '💾', t: 'Progression en ligne', ok: ME.enLigne, alt: 'sur ce PC' },
       { ico: '⚙️', t: 'Gérer l\'accès', ok: r === 'own' }
     ];
   }
   function phrase(){
-    if (ME.role === 'own') return 'Tu as tous les droits.';
+    if (ME.role === 'own') return 'Tu gères le site et les comptes.';
     if (ME.role === 'edi') return 'Tu peux tout faire, sauf gérer qui a accès.';
-    return 'Tu peux réviser. Pour déposer un cours : ' + (driveUrl() ? 'le dossier Drive.' : 'demande à Gaétan.');
+    return 'Ton compte perso : tes notes, ton calendrier et tes cartes ne sont visibles que par toi.';
   }
 
   /* ---------- Modèle C : écran d'accueil ---------- */
@@ -61,7 +62,7 @@
     c.appendChild(g);
     var btn = el('button', 'btn primary', 'Entrer ›'); btn.type = 'button';
     c.appendChild(btn);
-    c.appendChild(el('p', 'idwel-s', 'Reconnu automatiquement avec ton compte Claude'));
+    c.appendChild(el('p', 'idwel-s', 'Connecté avec ton compte · ta progression est sauvegardée en ligne'));
     s.appendChild(c);
     document.body.appendChild(s);
     requestAnimationFrame(function(){ requestAnimationFrame(function(){ s.classList.add('on'); }); });
@@ -94,7 +95,7 @@
   function openPop(anchor){
     pop = el('div', 'idpop'); pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', 'Mon profil');
     var h = el('div', 'idpop-h'); h.appendChild(avatar(false));
-    var t = el('div'); t.appendChild(el('b', null, ME.nom || 'Toi')); t.appendChild(el('span', null, 'Compte Claude · pas de mot de passe')); h.appendChild(t);
+    var t = el('div'); t.appendChild(el('b', null, ME.nom || 'Toi')); t.appendChild(el('span', null, 'Compte du site')); h.appendChild(t);
     pop.appendChild(h);
     var r = el('p', 'idpop-r'); r.appendChild(badge(ME.role)); r.appendChild(document.createTextNode(' ' + phrase())); pop.appendChild(r);
     var ul = el('ul', 'idlist');
@@ -106,11 +107,12 @@
     });
     pop.appendChild(ul);
     if (ME.role === 'own') {
-      pop.appendChild(el('p', 'idpop-n', '👥 Pour changer le rôle de quelqu\'un : menu « Partager » de l\'appli → Éditeur ou Observateur.'));
-    } else if (ME.role === 'obs' && driveUrl()) {
+      pop.appendChild(el('p', 'idpop-n', '👥 Les comptes et les rôles se gèrent dans Supabase (table « profils »).'));
+    } else if (driveUrl()) {
       var a = el('a', 'idlink', '📁 Déposer un cours (dossier Drive) ›'); a.href = driveUrl(); a.target = '_blank'; a.rel = 'noopener';
       pop.appendChild(a);
     }
+    if (window.BTSCOMPTE) { var lo = el('button', 'idout', 'Se déconnecter'); lo.type = 'button'; lo.addEventListener('click', function(){ window.BTSCOMPTE.deconnexion(); }); pop.appendChild(lo); }
     document.body.appendChild(pop);
     var rc = anchor.getBoundingClientRect();
     if (window.innerWidth < 900) {
@@ -151,7 +153,7 @@
     md.appendChild(el('p', 'num', m ? ((m.icone || '') + ' ' + m.nom) : '📚 Annales'));
     var h = el('h2', null, kind === 'annale' ? 'Déposer une annale' : 'Envoyer ton cours'); h.id = 'obs-t'; md.appendChild(h);
     var box = el('div', 'obs-box');
-    var p = el('p', 'obs-t'); p.appendChild(document.createTextNode('👀 Tu es ')); p.appendChild(el('b', null, 'Observateur')); p.appendChild(document.createTextNode(' : tu ne peux pas déposer directement sur le site.'));
+    var p = el('p', 'obs-t'); p.appendChild(document.createTextNode('📤 Les cours se déposent dans le '));  p.appendChild(el('b', null, 'dossier Drive de la classe')); p.appendChild(document.createTextNode(' : Claude les transforme en fiches et quiz.'));
     box.appendChild(p);
     var u = driveUrl();
     if (u) {
@@ -165,7 +167,6 @@
       box.appendChild(el('p', 'obs-n', 'Envoie tes photos ou ton PDF à Gaétan : il les mettra en ligne.'));
     }
     md.appendChild(box);
-    md.appendChild(el('div', 'obs-save', '💾 Ta progression (notions cochées, notes, cartes…) est enregistrée sur cet ordinateur seulement.'));
     sc.appendChild(md);
     document.body.appendChild(sc);
     requestAnimationFrame(function(){ requestAnimationFrame(function(){ sc.classList.add('on'); }); });

@@ -1295,6 +1295,9 @@ html[data-btn="glass"] .top{background:linear-gradient(180deg,rgba(255,255,255,.
 
 
 <!-- Formules : MathJax (rendu SVG, aucune police externe) -->
+<!-- Comptes : Supabase (connexion, progression perso, calendrier commun) -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="compte.js"></script>
 <script>
 window.MathJax = {
   tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']], processEscapes: true },
@@ -2003,7 +2006,7 @@ async function sendEnvoi(mid){
   var phrase = envKind === 'annale' ? 'J\'ai déposé une annale' + (mid ? ' de ' + mat(mid).nom : '') + (chap ? ' (' + chap + ')' : '') + ' sur le site' : 'J\'ai envoyé mon cours de ' + mat(mid).nom + (chap ? ' (' + chap + ')' : '') + ' sur le site';
   modal.querySelector('.mod').innerHTML =
     '<div class="sent-ok pop-in"><span class="big" aria-hidden="true">✅</span><h2 id="mod-t">C\'est envoyé !</h2>' +
-    '<p>' + plural(done.length, 'fichier') + ' rangé' + (done.length > 1 ? 's' : '') + ' dans le site. Claude les transforme en cours <b>automatiquement</b> (vérification toutes les heures, jour et nuit), pour toi et ton ami. Pressé ? Envoie cette phrase à Claude :</p>' +
+    '<p>' + plural(done.length, 'fichier') + ' rangé' + (done.length > 1 ? 's' : '') + ' dans le site. Claude les transforme en cours <b>automatiquement</b> (vérification toutes les heures, jour et nuit), pour toute la classe. Pressé ? Envoie cette phrase à Claude :</p>' +
     '<div class="phrase"><span id="phrase">' + esc(phrase) + '</span><button type="button" class="btn" id="copy-phrase">Copier</button></div>' +
     '<button type="button" class="btn primary" data-close>OK</button></div>';
   modal.querySelector('#copy-phrase').addEventListener('click', function(ev){
@@ -3154,7 +3157,7 @@ function rzPeople(){
     .sort(function(a, b){ var oa = rzIsOn(RZP.list[a]), ob = rzIsOn(RZP.list[b]); if (oa !== ob) return oa ? -1 : 1; if (a === RZP.me) return -1; if (b === RZP.me) return 1; return RZP.list[b].vu - RZP.list[a].vu; });
 }
 function rzWhoHtml(){
-  if (!RZP.ok) return '<h2>👥 Sur le site</h2><p class="rz-priv">Ouvre le site depuis Claude (connecté) pour voir qui est là.</p>';
+  if (!RZP.ok) return '<h2>👥 Sur le site</h2><p class="rz-priv">Connecte-toi pour voir qui est là.</p>';
   var ps = rzPeople(), on = ps.filter(function(id){ return rzIsOn(RZP.list[id]); }).length;
   return '<h2>👥 Sur le site <small>' + on + ' en ligne</small></h2><div class="rz-people">' + ps.map(function(id){
     var p = RZP.list[id], o = rzIsOn(p);
@@ -3311,7 +3314,7 @@ function rzProDraw(){
   var b = document.getElementById('rz-pro-b');
   if (!b) return;
   if (!RZS.ready) { b.innerHTML = '<p class="rz-priv">Chargement…</p>'; return; }
-  if (!RZS.s) { b.innerHTML = '<p class="rz-priv">Pas encore activé sur ce site : son créateur doit autoriser Claude à lire des images. En attendant, ajoute tes notes avec le formulaire.</p>'; return; }
+  if (!RZS.s) { b.innerHTML = '<p class="rz-priv">La lecture des captures Pronote ne marche pas sur cette version du site : ajoute tes notes avec le formulaire.</p>'; return; }
   if (RZS.st === 'load') { b.innerHTML = '<p class="rz-load">⏳ Claude lit ta capture' + (RZS.nbCap > 1 ? ' n°' + RZS.nbCap : '') + '…</p>'; return; }
   var pick = function(label, cls){ return '<label class="' + cls + '">' + label + '<input type="file" class="rz-pro-f" accept="image/*" aria-label="Choisir une capture"></label>'; };
   if (RZS.st === 'prev') {
