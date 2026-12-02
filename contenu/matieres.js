@@ -9,7 +9,9 @@
 SITE.infos = {
   titre: "Révisions BTS Électrotechnique",
   // Ce qu'il faut envoyer ensuite à Claude (affiché sur l'accueil)
-  prochainEnvoi: "Ton prochain cours (autre matière ou nouveau chapitre d'électrotech) : clique sur « À compléter » et glisse tes photos ou ton PDF",
+  prochainEnvoi: "Ton prochain cours (autre matière ou nouveau chapitre d'électrotech) : clique sur « À compléter » puis dépose tes photos ou ton PDF dans le dossier Drive",
+  // Dossier Google Drive où la classe dépose ses cours (lu par Claude toutes les heures)
+  depotDrive: "https://drive.google.com/drive/folders/1I1rtlxpe94Xt86LAv3cS53Rx5mzb435m",
   miseAJour: "30/11/2026"
 };
 
