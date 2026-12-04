@@ -1300,6 +1300,105 @@ html[data-btn="glass"] .top{background:linear-gradient(180deg,rgba(255,255,255,.
 .rz-plink{border:0;background:none;color:var(--c);text-decoration:underline;font:inherit;font-size:12.5px;cursor:pointer;padding:2px}
 /* ================= Membres (admins) ================= */
 #rail-membres.mb-off{display:none !important}
+/* ===== ⚡ Révision express · 🧮 Calculatrices · 💬 Entraide ===== */
+.rz-big3{margin-bottom:10px}
+@media (max-width:899px){ .rz-big3{grid-template-columns:repeat(3,minmax(0,1fr))} .rz-big3 .rz-hub small{font-size:11px} }
+.xp-chips{display:flex;flex-wrap:wrap;gap:8px}
+.xp-chip{font:inherit;font-size:14px;font-weight:600;color:var(--text);padding:9px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);cursor:pointer;transition:background .2s ease,border-color .2s ease,transform .15s ease}
+.xp-chip:hover{border-color:rgba(255,106,26,.5)}
+.xp-chip:active{transform:scale(.97)}
+.xp-chip.on{background:rgba(255,106,26,.2);border-color:rgba(255,106,26,.7);color:#FFD2B5}
+.xp-why{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);font-size:14px;margin-top:8px}
+.xp-why>b{font-family:var(--font-display);font-size:19px;min-width:30px;text-align:center}
+.xp-why b.ko{color:#FF8A8A}.xp-why b.nw{color:#FFD966}.xp-why b.rv{color:#A9CCFF}
+.btn.xp-go{width:100%;height:54px;font-size:16px;justify-content:center}
+.xp-row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.xp-tag{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:999px;border:1px solid}
+.xp-tag.ko{background:rgba(255,107,107,.13);color:#FFB3B3;border-color:rgba(255,107,107,.35)}
+.xp-tag.nw{background:rgba(245,180,0,.12);color:#FFD966;border-color:rgba(245,180,0,.4)}
+.xp-tag.rv{background:rgba(90,160,255,.12);color:#A9CCFF;border-color:rgba(90,160,255,.4)}
+.xp-clock{font-family:var(--font-display);font-size:19px;font-variant-numeric:tabular-nums;transition:color .3s ease}
+.xp-clock.late{color:#FF8A8A}
+.xp-tbar{height:8px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin-top:12px}
+.xp-tbar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#FFB547,#FF6A1A);transition:width 1s linear}
+.xp-dots{display:flex;gap:5px;margin-top:10px}
+.xp-dots i{flex:1;height:6px;border-radius:9px;background:rgba(255,255,255,.1);transition:background .3s ease}
+.xp-dots i.ok{background:var(--ok)}.xp-dots i.ko{background:var(--bad)}.xp-dots i.cur{background:#FF6A1A}
+.xp-end{text-align:center}
+.xp-fire{font-size:54px;line-height:1.1}
+.xp-end h1{font-family:var(--font-display);font-size:26px}
+.xp-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.xp-kpis div{padding:12px 6px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07)}
+.xp-kpis b{display:block;font-family:var(--font-display);font-size:26px}
+.xp-kpis b.ok{color:#9BEDB4}.xp-kpis b.ko{color:#FFB3B3}
+.xp-kpis span{font-size:12.5px;color:var(--muted)}
+.xp-end-btns{display:flex;flex-wrap:wrap;gap:10px}
+.sv-opts{display:flex;flex-direction:column;gap:12px}
+.sv-opt .lbl{display:block;margin-bottom:8px}
+.sv-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.sv-head h2{margin:0}
+.sv-head div{display:flex;gap:8px}
+.sv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;margin-top:12px}
+.sv-in{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:14px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);cursor:text;transition:border-color .2s ease,background .2s ease}
+.sv-in .s{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.2}
+.sv-in .s b{font-size:15px}
+.sv-in .s small{font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sv-in .f{display:flex;align-items:center;gap:6px;width:132px;flex:none;height:42px;padding:0 10px;border-radius:10px;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.12)}
+.sv-in input{width:100%;min-width:0;background:none;border:0;outline:0;color:var(--text);font:inherit;font-size:16px;font-weight:600}
+.sv-in input::placeholder{color:var(--muted);font-weight:500}
+.sv-in em{font-style:normal;font-size:12px;color:var(--muted);white-space:nowrap}
+.sv-in:focus-within{border-color:rgba(255,106,26,.6)}
+.sv-in:focus-within .f{border-color:rgba(255,106,26,.7)}
+.sv-in.found{border-color:rgba(79,214,122,.35);background:rgba(79,214,122,.05)}
+.sv-in.found input::placeholder{color:#9BEDB4}
+.sv-list{display:flex;flex-direction:column;gap:8px}
+.sv-res{border-radius:14px;border:1px solid rgba(79,214,122,.35);background:rgba(79,214,122,.06);overflow:hidden;transition:background .2s ease}
+.sv-row{width:100%;display:flex;align-items:center;gap:10px;padding:12px 14px;background:none;border:0;color:var(--text);font:inherit;text-align:left;cursor:pointer}
+.sv-row>span:first-child{flex:1;min-width:0}
+.sv-row small{color:var(--muted);font-size:12.5px}
+.sv-row .v{font-family:var(--font-display);font-size:18px;color:#9BEDB4;white-space:nowrap}
+.sv-row .go{color:var(--muted);transition:transform .25s ease}
+.sv-res.open .sv-row .go{transform:rotate(90deg)}
+.sv-steps{padding:4px 14px 12px;border-top:1px dashed rgba(255,255,255,.1)}
+.sv-step{display:flex;gap:10px;font-size:14px;padding:8px 0;line-height:1.5}
+.sv-step+.sv-step{border-top:1px dashed rgba(255,255,255,.08)}
+.sv-step i{font-style:normal;width:22px;height:22px;border-radius:7px;background:rgba(255,106,26,.25);color:#FFD2B5;display:grid;place-items:center;font-size:12px;font-weight:800;flex:none;margin-top:1px}
+.sv-hint{font-size:12.5px;color:var(--muted);margin:8px 0 0}
+@media (max-width:600px){ .sv-grid{grid-template-columns:1fr 1fr;gap:8px} .sv-in{flex-direction:column;align-items:stretch;gap:6px;padding:8px} .sv-in .f{width:auto;height:40px} .sv-in .s small{white-space:normal;font-size:11px} }
+.sv-check{display:flex;flex-direction:column;gap:2px;margin-top:10px;padding:12px 14px;border-radius:14px;font-size:14px}
+.sv-check.ok{background:rgba(79,214,122,.1);border:1px solid rgba(79,214,122,.45)}
+.sv-check.ko{background:rgba(255,107,107,.1);border:1px solid rgba(255,107,107,.45)}
+.sv-piege{margin-top:12px}
+.btn.sv-copy{width:100%;justify-content:center;margin-top:14px;height:48px}
+.qa-card h2{display:flex;align-items:center;gap:8px}
+.qa-count{font-size:12px;font-weight:800;padding:2px 9px;border-radius:999px;background:rgba(90,160,255,.15);color:#A9CCFF;border:1px solid rgba(90,160,255,.4)}
+.qa{padding:13px;border-radius:14px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);margin-top:10px}
+.qa-who{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);flex-wrap:wrap}
+.qa-who b{color:var(--text)}
+.qa-av{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:12px;color:#0b0e13;flex:none}
+.qa-kind{font-size:11.5px;padding:2px 8px;border-radius:999px;background:rgba(255,255,255,.06)}
+.qa-x{margin-left:auto;font:inherit;font-size:12px;font-weight:700;color:var(--muted);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:3px 8px;cursor:pointer}
+.qa-x+.qa-x{margin-left:0}
+.qa-x:hover{color:var(--text)}
+.qa-txt{margin:8px 0 0;font-size:14.5px;line-height:1.5;overflow-wrap:anywhere}
+.qa-rep{margin:10px 0 0 10px;padding:10px 12px;border-left:3px solid rgba(255,255,255,.18);background:rgba(255,255,255,.03);border-radius:0 10px 10px 0}
+.qa-rep.ok{border-left-color:var(--ok);background:rgba(79,214,122,.07)}
+.qa-ok{font-size:12px;font-weight:700;color:#9BEDB4}
+.qa-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;font-size:13px;color:var(--muted)}
+.qa-link{font:inherit;font-weight:700;color:#FFB98A;background:none;border:0;padding:0;cursor:pointer}
+.qa-tag{display:inline-flex;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(245,180,0,.12);color:#FFD966;border:1px solid rgba(245,180,0,.4);text-decoration:none}
+.qa-ask{display:flex;align-items:center;gap:10px;width:100%;height:50px;padding:0 14px;margin-top:12px;border-radius:14px;border:1px dashed rgba(255,106,26,.6);background:rgba(255,106,26,.07);color:#FFD2B5;font:inherit;font-weight:700;font-size:14.5px;cursor:pointer;transition:background .2s ease}
+.qa-ask:hover{background:rgba(255,106,26,.14)}
+.qa-form{margin-top:12px;padding:12px;border-radius:14px;background:rgba(255,106,26,.06);border:1px solid rgba(255,106,26,.35)}
+.qa-form textarea{width:100%;resize:vertical;min-height:96px;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(0,0,0,.28);color:var(--text);font:inherit;font-size:15px;outline:0}
+.qa-form textarea:focus{border-color:rgba(255,106,26,.7)}
+.qa-sel{width:100%;height:44px;margin-top:6px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:#141920;color:var(--text);font:inherit;padding:0 10px}
+.qa-btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.qa-note{font-size:12px;color:var(--muted);margin:8px 0 0}
+.qa-tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.qa-tabs button{flex:none;font:inherit;font-size:13px;font-weight:700;padding:8px 12px;border-radius:10px;border:0;background:rgba(255,255,255,.06);color:var(--text);cursor:pointer;transition:background .2s ease}
+.qa-tabs button.on{background:#FF6A1A;color:#fff}
+
 .mb-sub{justify-self:start;align-self:flex-start;display:inline-block;margin:-4px 0 0;padding:4px 12px;border-radius:999px;font-size:13px;color:var(--muted);background:rgba(13,17,24,.88);border:1px solid var(--line)}
 .mb-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .mb-kpi b{display:block;font-family:var(--font-display);font-size:26px;line-height:1.1}.mb-kpi span{font-size:13px;color:var(--muted)}
@@ -1667,6 +1766,7 @@ function viewNotion(m, c, i, n, j){
   (n.complements || []).forEach(function(cp){
     html += '<section class="card complement-card"><h2><span aria-hidden="true">💡</span>Complément <small>ajouté par Claude, pas dans ton cours</small></h2><div class="prose">' + cp + '</div></section>';
   });
+  html += qaNotionBlock(m, c, n);
   var prev = c.notions[j - 1], next = c.notions[j + 1];
   html += '<nav class="pager" aria-label="Notions">' +
     (prev ? '<a href="#' + K(m.id, c.id, prev.id) + '"><small>← Notion précédente</small><span>' + prev.titre + '</span></a>' : '') +
@@ -2861,7 +2961,7 @@ function rzExtraNotion(m, c, n){
 
 /* ---- chapitre : tuile du calculateur ---- */
 function rzCalcTile(m, c){
-  return c.calc && RZ_CALCS[c.calc] ? '<a class="tile small" href="#' + K(m.id, c.id, 'calc') + '"><span class="num">Outil</span><span class="tile-name">🧮 Calculateur</span><span class="tile-meta">Pour vérifier tes résultats</span></a>' : '';
+  return c.calc && RZ_CALCS[c.calc] ? '<a class="tile small" href="#' + K(m.id, c.id, 'calc') + '"><span class="num">Outil</span><span class="tile-name">🧮 ' + (RZ_SOLV[c.calc] ? 'Calculatrice' : 'Calculateur') + '</span><span class="tile-meta">' + (RZ_SOLV[c.calc] ? 'Je remplis, le site trouve le reste' : 'Pour vérifier tes résultats') + '</span></a>' : '';
 }
 
 /* ---- mini-quiz détaillé : une question à la fois ---- */
@@ -3031,6 +3131,7 @@ var RZ_CALCS = {
   }
 };
 function viewCalc(m, c, i){
+  if (RZ_SOLV[c.calc]) { svView(m, c, i); return; }
   setAccent(m.couleur);
   setCrumbs([['Cours', '#'], [m.nom, '#' + m.id], [c.titre, '#' + K(m.id, c.id)], ['Calculateur', '#' + K(m.id, c.id, 'calc')]]);
   app.innerHTML = '<section class="head"><span class="head-ico" aria-hidden="true">🧮</span><div class="head-txt"><span class="num">' + chapLabel(c, i) + ' · Calculateur</span><h1>' + esc(c.titre) + '</h1>' +
@@ -3293,7 +3394,13 @@ function rzViewReviser(){
     return rzLi(x.m.icone, esc(x.c.titre), chapLabel(x.c, x.i) + ' · ' + plural(x.c.quiz.length, 'question'), badge, '#' + K(x.m.id, x.c.id, 'quiz'));
   }).join('');
   var w = weakPoints();
+  var qaN = QA.db && QA.ok ? qaSans().length : 0;
   app.innerHTML = rzHubHead('🧠', 'Réviser') +
+    '<div class="rz-big rz-big3">' +
+      rzHubTile('⚡', 'Express', '5 à 15 min', '#express') +
+      rzHubTile('🧮', 'Calculatrices', 'Formules du cours', '#calculs') +
+      rzHubTile('💬', 'Entraide', qaN ? qaN + ' sans réponse' : 'Questions', '#entraide') +
+    '</div>' +
     '<div class="rz-big">' +
       rzHubTile('🃏', 'Cartes', due ? due + ' à revoir' : 'À jour ✓', '#cartes') +
       rzHubTile('📝', 'Examen blanc', ex ? 'Dernier : ' + fmtNum(ex.note) + '/20' : 'Note sur 20', '#examen') +
@@ -3906,10 +4013,556 @@ app.addEventListener('input', function(e){
   if (e.target.id !== 'mb-q') return;
   MB.q = e.target.value; var tb = document.getElementById('mb-rows'); if (tb) tb.innerHTML = mbRows();
 });
+/* ================= ⚡ Révision express · 🧮 Calculatrices · 💬 Entraide (05/12/2026) ================= */
+RZ_ICO['⚡'] = '<path d="M13 2 4 14h7l-1 8 9-12h-7z"></path>';
+RZ_ICO['🧮'] = '<rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"></path>';
+RZ_ICO['💬'] = '<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"></path>';
+RZ_ICOC['⚡'] = '#FFB547'; RZ_ICOC['🧮'] = '#2DD4BF'; RZ_ICOC['💬'] = '#5B8CFF';
+RZ_HUB.express = 'reviser'; RZ_HUB.calculs = 'reviser'; RZ_HUB.entraide = 'reviser';
+function txtBr(s){ return esc(s).replace(/\n/g, '<br>'); }
+
+/* ---------------- ⚡ Révision express ---------------- */
+var XP = { dur: 10, mats: null, run: null, tick: null };
+function xpPool(){
+  var out = [];
+  openChapters().forEach(function(x){
+    (x.c.quiz || []).forEach(function(q, j){
+      if ((q.type || 'qcm') !== 'qcm' || !q.choix || q.choix.length < 2) return;
+      out.push({ x: x, q: q, j: j, k: K(x.m.id, x.c.id) + '--q' + j });
+    });
+  });
+  return out;
+}
+function xpMats(pool){
+  var seen = {}, out = [];
+  pool.forEach(function(p){ if (!seen[p.x.m.id]) { seen[p.x.m.id] = 1; out.push(p.x.m); } });
+  if (!XP.mats) { XP.mats = {}; out.forEach(function(m){ XP.mats[m.id] = true; }); }
+  return out;
+}
+function xpPlan(n, only){
+  var pool = xpPool(); xpMats(pool);
+  pool = pool.filter(function(p){ return XP.mats[p.x.m.id]; });
+  if (only) pool = pool.filter(function(p){ return only.indexOf(p.k) >= 0; });
+  var ko = [], neuf = [], reste = [];
+  shuffle(pool).forEach(function(p){
+    var s = state.qstats[p.k];
+    if (s && s.ko > s.ok) ko.push(p); else if (!s) neuf.push(p); else reste.push(p);
+  });
+  function unchecked(p){ var st = chapStats(p.x.m, p.x.c); return st.t ? (st.t - st.d) / st.t : 0; }
+  neuf.sort(function(a, b){ return unchecked(b) - unchecked(a); });
+  reste.sort(function(a, b){ var sa = state.qstats[a.k], sb = state.qstats[b.k]; return (sa.ok / (sa.ok + sa.ko)) - (sb.ok / (sb.ok + sb.ko)); });
+  var pick = [], tag = {};
+  [[ko, 'ko'], [neuf, 'neuf'], [reste, 'reste']].forEach(function(g){ g[0].forEach(function(p){ if (pick.length < n) { pick.push(p); tag[p.k] = g[1]; } }); });
+  return { qs: pick, tag: tag, total: pool.length };
+}
+function xpChapNames(list){
+  var o = [];
+  list.forEach(function(p){ var t = p.x.c.titre; if (o.indexOf(t) < 0) o.push(t); });
+  return o.slice(0, 2).join(', ') + (o.length > 2 ? '…' : '');
+}
+function xpStop(){ if (XP.tick) { clearInterval(XP.tick); XP.tick = null; } }
+function xpStart(only){
+  var n = only ? only.length : XP.dur, plan = xpPlan(n, only);
+  if (!plan.qs.length) return;
+  XP.run = { qs: plan.qs.map(function(p){ return { p: p, order: shuffle(p.q.choix.map(function(x, b){ return b; })), rep: null, tag: plan.tag[p.k] }; }),
+    pos: 0, good: 0, fin: false, end: Date.now() + (only ? Math.max(2, only.length) : XP.dur) * 60000, dur: only ? Math.max(2, only.length) : XP.dur };
+  xpStop();
+  XP.tick = setInterval(xpClock, 1000);
+  redraw(viewExpress); window.scrollTo(0, 0);
+}
+function xpLeft(){ return XP.run ? Math.max(0, XP.run.end - Date.now()) : 0; }
+function xpClockTxt(){ var s = Math.ceil(xpLeft() / 1000); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
+function xpClock(){
+  if (lastKey !== 'express' || !XP.run || XP.run.fin) { xpStop(); return; }
+  var c = document.getElementById('xp-clock'), b = document.getElementById('xp-tbar');
+  if (c) { c.textContent = '⏱ ' + xpClockTxt(); c.classList.toggle('late', xpLeft() < 60000); }
+  if (b) b.style.width = (100 - xpLeft() / (XP.run.dur * 600)) + '%';
+  if (!xpLeft()) { XP.run.fin = true; xpStop(); redraw(viewExpress); }
+}
+function viewExpress(){
+  setAccent(null); setCrumbs([['Révision express', '#express']]);
+  var r = XP.run;
+  if (r && r.fin) return xpBilan();
+  if (r) return xpQuestion();
+  var pool = xpPool(), mats = xpMats(pool);
+  if (!pool.length) { app.innerHTML = rzHubHead('⚡', 'Révision express') + empty('Pas encore de questions', 'La révision express utilise les quiz de tes chapitres. Ils arrivent avec tes cours.'); return; }
+  var plan = xpPlan(XP.dur), ko = plan.qs.filter(function(p){ return plan.tag[p.k] === 'ko'; }), neuf = plan.qs.filter(function(p){ return plan.tag[p.k] === 'neuf'; }), reste = plan.qs.length - ko.length - neuf.length;
+  var why = '';
+  if (ko.length) why += '<div class="xp-why"><b class="ko">' + ko.length + '</b><span>' + (ko.length > 1 ? 'questions ratées' : 'question ratée') + ' · <b>' + esc(xpChapNames(ko)) + '</b></span></div>';
+  if (neuf.length) why += '<div class="xp-why"><b class="nw">' + neuf.length + '</b><span>' + (neuf.length > 1 ? 'questions jamais faites' : 'question jamais faite') + ' · ' + esc(xpChapNames(neuf)) + '</span></div>';
+  if (reste) why += '<div class="xp-why"><b class="rv">' + reste + '</b><span>' + (reste > 1 ? 'questions' : 'question') + ' pour garder le reste en tête</span></div>';
+  app.innerHTML = rzHubHead('⚡', 'Révision express') +
+    '<section class="card"><p class="sub" style="margin:0 0 12px">Un mélange de tes points faibles, chrono en main. Une question par minute.</p>' +
+    '<p class="lbl">Combien de temps ?</p><div class="xp-chips">' + [5, 10, 15].map(function(d){ return '<button type="button" class="xp-chip' + (XP.dur === d ? ' on' : '') + '" data-xpdur="' + d + '" aria-pressed="' + (XP.dur === d) + '">' + d + ' min</button>'; }).join('') + '</div>' +
+    (mats.length > 1 ? '<p class="lbl" style="margin-top:14px">Matières</p><div class="xp-chips">' + mats.map(function(m){ return '<button type="button" class="xp-chip' + (XP.mats[m.id] ? ' on' : '') + '" data-xpmat="' + m.id + '" aria-pressed="' + !!XP.mats[m.id] + '">' + m.icone + ' ' + esc(m.nom) + '</button>'; }).join('') + '</div>' : '') + '</section>' +
+    '<section class="card"><h2>🎯 Ce qu\'on va revoir</h2>' + (why || '<p class="rz-priv">Choisis au moins une matière.</p>') + '</section>' +
+    '<button type="button" class="btn primary xp-go" data-xpgo' + (plan.qs.length ? '' : ' disabled') + '>⚡ C\'est parti · ' + plural(plan.qs.length, 'question') + '</button>';
+}
+function xpQuestion(){
+  var r = XP.run, it = r.qs[r.pos], q = it.p.q, n = r.qs.length, done = it.rep !== null;
+  var dots = r.qs.map(function(x, k){ return '<i class="' + (k === r.pos ? 'cur' : x.rep === null ? '' : x.ok ? 'ok' : 'ko') + '"></i>'; }).join('');
+  var tag = it.tag === 'ko' ? '<span class="xp-tag ko">🎯 Ratée la dernière fois</span>' : it.tag === 'neuf' ? '<span class="xp-tag nw">✨ Nouvelle</span>' : '<span class="xp-tag rv">🔁 Révision</span>';
+  var html = '<section class="card xp-top"><div class="xp-row">' + tag + '<b class="xp-clock" id="xp-clock">⏱ ' + xpClockTxt() + '</b></div>' +
+    '<div class="xp-tbar"><i id="xp-tbar" style="width:' + (100 - xpLeft() / (r.dur * 600)) + '%"></i></div><div class="xp-dots">' + dots + '</div></section>' +
+    '<section class="card" id="xp-q"><p class="q-num">Question ' + (r.pos + 1) + ' / ' + n + ' · ' + esc(it.p.x.c.titre) + '</p><h2 class="q-text">' + q.question + '</h2>' + rzDataHtml(q) +
+    '<div class="choices">' + it.order.map(function(b, k){
+      var cls = !done ? '' : b === q.bonne ? ' good' : b === it.rep ? ' bad' : '';
+      return '<button type="button" class="choice' + cls + '" data-xpc="' + b + '"' + (done ? ' disabled' : '') + '><span class="letter">' + 'ABCDEFGH'[k] + '</span><span>' + q.choix[b] + '</span></button>';
+    }).join('') + '</div>';
+  if (done) {
+    html += '<div class="rz-fb ' + (it.ok ? 'ok' : 'ko') + '">' + (it.ok ? '<b class="ok">✔ Bien joué !</b>' : '<b class="ko">✘ Pas tout à fait.</b>') +
+      '<span class="rz-good">Réponse : <b>' + rzAnswerText(q) + '</b></span>' + (q.explication ? '<div>' + q.explication + '</div>' : '') + '</div>';
+  }
+  html += '</section>';
+  if (done) html += '<button type="button" class="btn primary xp-go" data-xpnext>' + (r.pos + 1 >= n ? '🏁 Voir mon bilan' : 'Suivante ›') + '</button>';
+  else html += '<div class="xp-row"><button type="button" class="btn" data-xpskip>Je ne sais pas</button><button type="button" class="btn" data-xpquit>Arrêter</button></div>';
+  app.innerHTML = html;
+}
+function xpAnswer(b, skip){
+  var r = XP.run, it = r.qs[r.pos]; if (!it || it.rep !== null) return;
+  it.rep = skip ? -1 : b; it.ok = !skip && b === it.p.q.bonne;
+  if (it.ok) r.good++;
+  recordQ(it.p.k, it.ok);
+  rzCelebrate(it.ok);
+  redraw(viewExpress);
+  var fb = app.querySelector('.rz-fb'); if (fb) { var rc = fb.getBoundingClientRect(); if (rc.bottom > window.innerHeight - 90) window.scrollBy({ top: rc.bottom - window.innerHeight + 110, behavior: REDUCED ? 'auto' : 'smooth' }); }
+}
+function xpBilan(){
+  var r = XP.run, faites = r.qs.filter(function(x){ return x.rep !== null; }), bad = faites.filter(function(x){ return !x.ok; });
+  var pct = faites.length ? Math.round(r.good / faites.length * 100) : 0;
+  var byChap = {};
+  bad.forEach(function(x){ var t = x.p.x.c.titre; byChap[t] = (byChap[t] || 0) + 1; });
+  app.innerHTML = '<section class="card xp-end"><div class="xp-fire" aria-hidden="true">' + (pct >= 70 ? '🔥' : pct >= 40 ? '💪' : '📚') + '</div><h1>Session finie !</h1>' +
+    '<p class="sub">' + plural(faites.length, 'question') + ' sur ' + r.qs.length + (xpLeft() ? '' : ' · temps écoulé ⏱') + '</p>' +
+    '<div class="xp-kpis"><div><b class="ok">' + r.good + '</b><span>' + (r.good > 1 ? 'sues' : 'sue') + '</span></div><div><b class="ko">' + bad.length + '</b><span>à revoir</span></div><div><b>' + pct + ' %</b><span>réussite</span></div></div></section>' +
+    (bad.length ? '<section class="card"><h2>🎯 À revoir en priorité</h2>' + Object.keys(byChap).map(function(t){ return '<div class="xp-why"><b class="ko">' + byChap[t] + '</b><span>' + esc(t) + '</span></div>'; }).join('') +
+      '<ul class="rz-wrong" style="margin-top:12px">' + bad.map(function(x){ return '<li><b>' + x.p.q.question + '</b>Réponse : ' + rzAnswerText(x.p.q) + '</li>'; }).join('') + '</ul></section>' : '<section class="card"><p style="margin:0">Aucune erreur, bravo 💪</p></section>') +
+    '<div class="xp-end-btns">' + (bad.length ? '<button type="button" class="btn primary" data-xpredo>↻ Refaire les ' + plural(bad.length, 'ratée') + '</button>' : '') +
+    '<button type="button" class="btn' + (bad.length ? '' : ' primary') + '" data-xpnew>⚡ Nouvelle session</button><a class="btn" href="#reviser">Retour à Réviser</a></div>';
+  if (pct >= 70 && faites.length >= 3) setTimeout(function(){ rzConfetti(window.innerWidth / 2, 160, 40); }, 250);
+}
+app.addEventListener('click', function(e){
+  if (lastKey !== 'express') return;
+  var t = e.target, d;
+  if ((d = t.closest('[data-xpdur]'))) { XP.dur = +d.getAttribute('data-xpdur'); redraw(viewExpress); return; }
+  if ((d = t.closest('[data-xpmat]'))) { var id = d.getAttribute('data-xpmat'); XP.mats[id] = !XP.mats[id]; redraw(viewExpress); return; }
+  if (t.closest('[data-xpgo]')) { xpStart(); return; }
+  if ((d = t.closest('[data-xpc]')) && !d.disabled) { xpAnswer(+d.getAttribute('data-xpc')); return; }
+  if (t.closest('[data-xpskip]')) { xpAnswer(null, true); return; }
+  if (t.closest('[data-xpquit]')) { XP.run.fin = true; xpStop(); redraw(viewExpress); return; }
+  if (t.closest('[data-xpnext]')) { var r = XP.run; if (r.pos + 1 >= r.qs.length) { r.fin = true; xpStop(); } else r.pos++; redraw(viewExpress); window.scrollTo(0, 0); return; }
+  if (t.closest('[data-xpredo]')) { var keys = XP.run.qs.filter(function(x){ return x.rep !== null && !x.ok; }).map(function(x){ return x.p.k; }); xpStart(keys); return; }
+  if (t.closest('[data-xpnew]')) { XP.run = null; xpStop(); redraw(viewExpress); window.scrollTo(0, 0); return; }
+});
+window.addEventListener('hashchange', function(){ if (location.hash !== '#express') { xpStop(); if (XP.run && XP.run.fin) XP.run = null; } else if (XP.run && !XP.run.fin && !XP.tick) XP.tick = setInterval(xpClock, 1000); });
+
+/* ---------------- 🧮 Calculatrices : je remplis, le site trouve le reste ---------------- */
+function sv(id, sym, nom, u){ return { id: id, sym: sym, nom: nom, u: u || '' }; }
+function rl(o, i, f, t, n, comp){ return { o: o, i: i, f: f, t: t, n: n, comp: !!comp }; }
+var SQ3 = '√3';
+var RZ_SOLV = {
+  moteur: {
+    opts: [{ id: 'res', lab: 'Réseau', ch: [['tri', 'Triphasé'], ['mono', 'Monophasé']] }, { id: 'cpl', lab: 'Couplage', ch: [['etoile', 'Étoile (Y)'], ['triangle', 'Triangle (Δ)']], si: { res: 'tri' } }],
+    vars: [sv('f', 'f', 'Fréquence', 'Hz'), sv('p', 'p', 'Paires de pôles'), sv('Np', 'N<sub>p</sub>', 'Nombre total de pôles'), sv('ns', 'n<sub>s</sub>', 'Vitesse de synchronisme', 'tr/min'), sv('n', 'n', 'Vitesse du rotor', 'tr/min'),
+      sv('g', 'g', 'Glissement (décimal)'), sv('gp', 'g (%)', 'Glissement', '%'), sv('U', 'U', 'Tension entre phases', 'V'), sv('I', 'I', 'Courant en ligne', 'A'), sv('cos', 'cos φ', 'Facteur de puissance'),
+      sv('Pa', 'P<sub>a</sub>', 'Puissance absorbée', 'kW'), sv('Pu', 'P<sub>u</sub>', 'Puissance utile', 'kW'), sv('eta', 'η', 'Rendement (décimal)'), sv('etap', 'η (%)', 'Rendement', '%'), sv('pertes', 'Pertes', 'Pertes totales', 'kW'),
+      sv('W', 'Ω', 'Vitesse angulaire', 'rad/s'), sv('C', 'C', 'Couple utile', 'N·m'), sv('V', 'V', 'Tension d\'un enroulement', 'V'), sv('J', 'J', 'Courant dans un enroulement', 'A')],
+    rel: function(o){
+      var tri = o.res !== 'mono', k = tri ? SQ3 + ' × ' : '', kv = tri ? Math.sqrt(3) : 1;
+      var r = [
+        rl('ns', ['f', 'p'], function(v){ return 60 * v.f / v.p; }, '60 × {f} / {p}', 'vitesse-glissement'),
+        rl('ns', ['f', 'Np'], function(v){ return 120 * v.f / v.Np; }, '120 × {f} / {Np}', 'vitesse-glissement'),
+        rl('g', ['ns', 'n'], function(v){ return (v.ns - v.n) / v.ns; }, '({ns} − {n}) / {ns}', 'vitesse-glissement'),
+        rl('g', ['gp'], function(v){ return v.gp / 100; }, '{gp} / 100', 'vitesse-glissement'),
+        rl('gp', ['g'], function(v){ return v.g * 100; }, '{g} × 100', 'vitesse-glissement'),
+        rl('n', ['ns', 'g'], function(v){ return v.ns * (1 - v.g); }, '{ns} × (1 − {g})', 'vitesse-glissement'),
+        rl('Pa', ['U', 'I', 'cos'], function(v){ return kv * v.U * v.I * v.cos / 1000; }, k + '{U} × {I} × {cos} ÷ 1000', 'puissances-rendement'),
+        rl('I', ['Pa', 'U', 'cos'], function(v){ return v.Pa * 1000 / (kv * v.U * v.cos); }, '{Pa} × 1000 / (' + k + '{U} × {cos})', 'puissances-rendement'),
+        rl('eta', ['Pu', 'Pa'], function(v){ return v.Pu / v.Pa; }, '{Pu} / {Pa}', 'puissances-rendement'),
+        rl('eta', ['etap'], function(v){ return v.etap / 100; }, '{etap} / 100', 'puissances-rendement'),
+        rl('etap', ['eta'], function(v){ return v.eta * 100; }, '{eta} × 100', 'puissances-rendement'),
+        rl('Pu', ['eta', 'Pa'], function(v){ return v.eta * v.Pa; }, '{eta} × {Pa}', 'puissances-rendement'),
+        rl('Pa', ['Pu', 'eta'], function(v){ return v.Pu / v.eta; }, '{Pu} / {eta}', 'puissances-rendement'),
+        rl('pertes', ['Pa', 'Pu'], function(v){ return v.Pa - v.Pu; }, '{Pa} − {Pu}', 'pertes'),
+        rl('Pa', ['Pu', 'pertes'], function(v){ return v.Pu + v.pertes; }, '{Pu} + {pertes}', 'pertes'),
+        rl('Pu', ['Pa', 'pertes'], function(v){ return v.Pa - v.pertes; }, '{Pa} − {pertes}', 'pertes'),
+        rl('W', ['n'], function(v){ return 2 * Math.PI * v.n / 60; }, '2 × π × {n} / 60', 'couple'),
+        rl('C', ['Pu', 'W'], function(v){ return v.Pu * 1000 / v.W; }, '{Pu} × 1000 / {W}', 'couple')
+      ];
+      if (tri && o.cpl === 'triangle') r.push(rl('V', ['U'], function(v){ return v.U; }, '{U}', 'couplage'), rl('J', ['I'], function(v){ return v.I / Math.sqrt(3); }, '{I} / ' + SQ3, 'couplage'));
+      else if (tri) r.push(rl('V', ['U'], function(v){ return v.U / Math.sqrt(3); }, '{U} / ' + SQ3, 'couplage'), rl('J', ['I'], function(v){ return v.I; }, '{I}', 'couplage'));
+      return r;
+    },
+    ex: { f: '50', p: '2', n: '1440', U: '400', I: '20', cos: '0,85', Pu: '10' }
+  },
+  chute: {
+    opts: [{ id: 'res', lab: 'Réseau', ch: [['tri', 'Triphasé'], ['mono', 'Monophasé']] }, { id: 'met', lab: 'Méthode', ch: [['r', 'Approximation résistive'], ['rx', 'Avec R\' et X\'']] }],
+    vars: [sv('rho', 'ρ', 'Résistivité', 'Ω·mm²/m'), sv('L', 'L', 'Longueur', 'm'), sv('S', 'S', 'Section', 'mm²'), sv('I', 'I', 'Courant', 'A'), sv('cos', 'cos φ', 'Facteur de puissance'), sv('sin', 'sin φ', 'Sinus de φ'),
+      sv('Rl', 'R\'', 'Résistance linéique', 'Ω/km'), sv('Xl', 'X\'', 'Réactance linéique', 'Ω/km'), sv('R', 'R', 'Résistance d\'un conducteur', 'Ω'), sv('dU', 'ΔU', 'Chute de tension', 'V'),
+      sv('Uref', 'U<sub>réf</sub>', 'Tension de référence', 'V'), sv('dUp', 'ΔU (%)', 'Chute de tension', '%'), sv('Ud', 'U<sub>départ</sub>', 'Tension au départ', 'V'), sv('Ua', 'U<sub>arrivée</sub>', 'Tension à l\'arrivée', 'V'),
+      sv('lim', 'Limite', 'Chute autorisée', '%'), sv('dUmax', 'ΔU<sub>max</sub>', 'Chute maximale autorisée', 'V'), sv('Smin', 'S<sub>mini</sub>', 'Section minimale', 'mm²')],
+    rel: function(o){
+      var tri = o.res !== 'mono', k = tri ? SQ3 : '2', kv = tri ? Math.sqrt(3) : 2;
+      var r = [
+        rl('R', ['rho', 'L', 'S'], function(v){ return v.rho * v.L / v.S; }, '{rho} × {L} / {S}', 'definition'),
+        rl('dUp', ['dU', 'Uref'], function(v){ return v.dU / v.Uref * 100; }, '{dU} / {Uref} × 100', 'definition'),
+        rl('dU', ['dUp', 'Uref'], function(v){ return v.dUp * v.Uref / 100; }, '{dUp} × {Uref} / 100', 'definition'),
+        rl('Ua', ['Ud', 'dU'], function(v){ return v.Ud - v.dU; }, '{Ud} − {dU}', 'definition'),
+        rl('dU', ['Ud', 'Ua'], function(v){ return v.Ud - v.Ua; }, '{Ud} − {Ua}', 'definition'),
+        rl('dUmax', ['lim', 'Uref'], function(v){ return v.lim * v.Uref / 100; }, '{lim} × {Uref} / 100', 'verification-section')
+      ];
+      if (o.met === 'rx') {
+        r.unshift(rl('sin', ['cos'], function(v){ return Math.sqrt(1 - v.cos * v.cos); }, '√(1 − {cos}²)', 'r-et-x', true),
+          rl('dU', ['L', 'I', 'Rl', 'cos', 'Xl', 'sin'], function(v){ return kv * v.L / 1000 * v.I * (v.Rl * v.cos + v.Xl * v.sin); }, k + ' × ({L} ÷ 1000) × {I} × ({Rl} × {cos} + {Xl} × {sin})', 'r-et-x'));
+      } else {
+        r.unshift(rl('dU', ['rho', 'L', 'I', 'cos', 'S'], function(v){ return kv * v.rho * v.L * v.I * v.cos / v.S; }, k + ' × {rho} × {L} × {I} × {cos} / {S}', 'approx-resistive'));
+        r.push(rl('Smin', ['rho', 'L', 'I', 'cos', 'dUmax'], function(v){ return kv * v.rho * v.L * v.I * v.cos / v.dUmax; }, k + ' × {rho} × {L} × {I} × {cos} / {dUmax}', 'verification-section'));
+      }
+      return r;
+    },
+    checks: [{ i: ['dUp', 'lim'], ok: function(v){ return v.dUp <= v.lim; }, t: function(v, f){ return 'ΔU = ' + f(v.dUp) + ' % ' + (v.dUp <= v.lim ? '≤' : '>') + ' ' + f(v.lim) + ' %'; }, oui: 'Conforme', non: 'Hors limite : augmente la section' },
+             { i: ['S', 'Smin'], ok: function(v){ return v.S >= v.Smin; }, t: function(v, f){ return 'S = ' + f(v.S) + ' mm² ' + (v.S >= v.Smin ? '≥' : '<') + ' S<sub>mini</sub> = ' + f(v.Smin) + ' mm²'; }, oui: 'Section suffisante', non: 'Section trop petite' }],
+    ex: { rho: '0,0225', L: '130', S: '6', I: '22,5', cos: '0,85', Uref: '400', lim: '5' }
+  },
+  cc: {
+    opts: [{ id: 'res', lab: 'Court-circuit', ch: [['tri', 'Triphasé'], ['mono', 'Monophasé']] }],
+    vars: [sv('U', 'U', 'Tension', 'V'), sv('R', 'R<sub>tot</sub>', 'Résistance totale', 'mΩ'), sv('X', 'X<sub>tot</sub>', 'Réactance totale', 'mΩ'), sv('Z', 'Z<sub>tot</sub>', 'Impédance totale', 'mΩ'),
+      sv('Iccz', 'I<sub>cc</sub>', 'Icc calculé avec Z', 'A'), sv('Sn', 'S<sub>n</sub>', 'Puissance du transformateur', 'kVA'), sv('In', 'I<sub>n</sub>', 'Courant nominal secondaire', 'A'),
+      sv('ucc', 'u<sub>cc</sub>', 'Tension de court-circuit', '%'), sv('Icct', 'I<sub>cc transfo</sub>', 'Icc aux bornes du transformateur', 'A'), sv('Scc', 'S<sub>cc</sub>', 'Puissance de court-circuit', 'MVA'), sv('Icu', 'I<sub>cu</sub>', 'Pouvoir de coupure du disjoncteur', 'kA')],
+    rel: function(o){
+      var tri = o.res !== 'mono';
+      return [
+        rl('Z', ['R', 'X'], function(v){ return Math.sqrt(v.R * v.R + v.X * v.X); }, '√({R}² + {X}²)', 'serie'),
+        tri ? rl('Iccz', ['U', 'Z'], function(v){ return v.U / (Math.sqrt(3) * v.Z / 1000); }, '{U} / (' + SQ3 + ' × {Z} ÷ 1000)', 'icc')
+            : rl('Iccz', ['U', 'Z'], function(v){ return v.U / (v.Z / 1000); }, '{U} / ({Z} ÷ 1000)', 'icc'),
+        rl('In', ['Sn', 'U'], function(v){ return v.Sn * 1000 / (Math.sqrt(3) * v.U); }, '{Sn} × 1000 / (' + SQ3 + ' × {U})', 'transformateur'),
+        rl('Icct', ['In', 'ucc'], function(v){ return v.In * 100 / v.ucc; }, '{In} × 100 / {ucc}', 'transformateur'),
+        rl('Scc', ['U', 'Icct'], function(v){ return Math.sqrt(3) * v.U * v.Icct / 1e6; }, SQ3 + ' × {U} × {Icct} ÷ 10⁶', 'puissance-cc'),
+        rl('Scc', ['U', 'Iccz'], function(v){ return Math.sqrt(3) * v.U * v.Iccz / 1e6; }, SQ3 + ' × {U} × {Iccz} ÷ 10⁶', 'puissance-cc')
+      ];
+    },
+    checks: [{ i: ['Icu', 'Icct'], ok: function(v){ return v.Icu * 1000 >= v.Icct; }, t: function(v, f){ return 'I<sub>cu</sub> = ' + f(v.Icu) + ' kA ' + (v.Icu * 1000 >= v.Icct ? '≥' : '<') + ' I<sub>cc</sub> = ' + f(v.Icct / 1000) + ' kA'; }, oui: 'Pouvoir de coupure suffisant', non: 'Pouvoir de coupure trop faible' },
+             { i: ['Icu', 'Iccz'], ok: function(v){ return v.Icu * 1000 >= v.Iccz; }, t: function(v, f){ return 'I<sub>cu</sub> = ' + f(v.Icu) + ' kA ' + (v.Icu * 1000 >= v.Iccz ? '≥' : '<') + ' I<sub>cc</sub> (avec Z) = ' + f(v.Iccz / 1000) + ' kA'; }, oui: 'Pouvoir de coupure suffisant', non: 'Pouvoir de coupure trop faible' }],
+    ex: { U: '400', Sn: '630', ucc: '4', Icu: '25', R: '5', X: '12' }
+  },
+  bilan: {
+    opts: [{ id: 'res', lab: 'Réseau', ch: [['tri', 'Triphasé'], ['mono', 'Monophasé']] }],
+    vars: [sv('U', 'U', 'Tension', 'V'), sv('I', 'I', 'Courant', 'A'), sv('cos', 'cos φ', 'Facteur de puissance'), sv('sin', 'sin φ', 'Sinus de φ'), sv('tan', 'tan φ', 'Tangente de φ'),
+      sv('P', 'P', 'Puissance active (absorbée)', 'kW'), sv('Q', 'Q', 'Puissance réactive', 'kvar'), sv('S', 'S', 'Puissance apparente', 'kVA'), sv('eta', 'η', 'Rendement (décimal)'), sv('Pu', 'P<sub>u</sub>', 'Puissance utile', 'kW')],
+    rel: function(o){
+      var tri = o.res !== 'mono', k = tri ? SQ3 + ' × ' : '', kv = tri ? Math.sqrt(3) : 1, n = 'mono-tri';
+      return [
+        rl('S', ['U', 'I'], function(v){ return kv * v.U * v.I / 1000; }, k + '{U} × {I} ÷ 1000', n),
+        rl('P', ['U', 'I', 'cos'], function(v){ return kv * v.U * v.I * v.cos / 1000; }, k + '{U} × {I} × {cos} ÷ 1000', n),
+        rl('tan', ['cos'], function(v){ return Math.tan(Math.acos(v.cos)); }, 'tan(arccos({cos}))', 'triangle'),
+        rl('sin', ['cos'], function(v){ return Math.sqrt(1 - v.cos * v.cos); }, '√(1 − {cos}²)', 'triangle', true),
+        rl('Q', ['P', 'tan'], function(v){ return v.P * v.tan; }, '{P} × {tan}', 'triangle'),
+        rl('S', ['P', 'Q'], function(v){ return Math.sqrt(v.P * v.P + v.Q * v.Q); }, '√({P}² + {Q}²)', 'triangle'),
+        rl('P', ['S', 'cos'], function(v){ return v.S * v.cos; }, '{S} × {cos}', 'triangle'),
+        rl('Q', ['S', 'sin'], function(v){ return v.S * v.sin; }, '{S} × {sin}', 'triangle'),
+        rl('cos', ['P', 'S'], function(v){ return v.P / v.S; }, '{P} / {S}', 'triangle'),
+        rl('tan', ['Q', 'P'], function(v){ return v.Q / v.P; }, '{Q} / {P}', 'triangle'),
+        rl('cos', ['tan'], function(v){ return Math.cos(Math.atan(v.tan)); }, 'cos(arctan({tan}))', 'triangle', true),
+        rl('I', ['P', 'U', 'cos'], function(v){ return v.P * 1000 / (kv * v.U * v.cos); }, '{P} × 1000 / (' + k + '{U} × {cos})', 'courant'),
+        rl('I', ['S', 'U'], function(v){ return v.S * 1000 / (kv * v.U); }, '{S} × 1000 / ' + (tri ? '(' + SQ3 + ' × {U})' : '{U}'), 'courant'),
+        rl('P', ['Pu', 'eta'], function(v){ return v.Pu / v.eta; }, '{Pu} / {eta}', 'rendement'),
+        rl('Pu', ['eta', 'P'], function(v){ return v.eta * v.P; }, '{eta} × {P}', 'rendement'),
+        rl('eta', ['Pu', 'P'], function(v){ return v.Pu / v.P; }, '{Pu} / {P}', 'rendement')
+      ];
+    },
+    ex: { U: '400', P: '40', cos: '0,8' }
+  },
+  comp: {
+    opts: [{ id: 'cpl', lab: 'Condensateurs', ch: [['triangle', 'Triphasé, en triangle'], ['etoile', 'Triphasé, en étoile'], ['mono', 'Monophasé']] }],
+    vars: [sv('P', 'P', 'Puissance active', 'kW'), sv('cos1', 'cos φ<sub>1</sub>', 'cos φ avant'), sv('tan1', 'tan φ<sub>1</sub>', 'tan φ avant'), sv('cos2', 'cos φ<sub>2</sub>', 'cos φ visé'), sv('tan2', 'tan φ<sub>2</sub>', 'tan φ visée'),
+      sv('Q1', 'Q<sub>1</sub>', 'Réactif avant', 'kvar'), sv('Q2', 'Q<sub>2</sub>', 'Réactif après', 'kvar'), sv('Qc', 'Q<sub>c</sub>', 'Puissance réactive à compenser', 'kvar'), sv('S1', 'S<sub>1</sub>', 'Apparente avant', 'kVA'), sv('S2', 'S<sub>2</sub>', 'Apparente après', 'kVA'),
+      sv('U', 'U', 'Tension', 'V'), sv('f', 'f', 'Fréquence', 'Hz'), sv('w', 'ω', 'Pulsation', 'rad/s'), sv('C', 'C', 'Capacité d\'un condensateur', 'µF'), sv('Ic', 'I<sub>c</sub>', 'Courant de la batterie', 'A')],
+    rel: function(o){
+      var mono = o.cpl === 'mono', tr = o.cpl === 'triangle';
+      return [
+        rl('tan1', ['cos1'], function(v){ return Math.tan(Math.acos(v.cos1)); }, 'tan(arccos({cos1}))', 'qc'),
+        rl('tan2', ['cos2'], function(v){ return Math.tan(Math.acos(v.cos2)); }, 'tan(arccos({cos2}))', 'qc'),
+        rl('tan1', ['Q1', 'P'], function(v){ return v.Q1 / v.P; }, '{Q1} / {P}', 'avant-apres'),
+        rl('Q1', ['P', 'tan1'], function(v){ return v.P * v.tan1; }, '{P} × {tan1}', 'avant-apres'),
+        rl('Q2', ['P', 'tan2'], function(v){ return v.P * v.tan2; }, '{P} × {tan2}', 'avant-apres'),
+        rl('Qc', ['P', 'tan1', 'tan2'], function(v){ return v.P * (v.tan1 - v.tan2); }, '{P} × ({tan1} − {tan2})', 'qc'),
+        rl('Qc', ['Q1', 'Q2'], function(v){ return v.Q1 - v.Q2; }, '{Q1} − {Q2}', 'avant-apres'),
+        rl('Q2', ['Q1', 'Qc'], function(v){ return v.Q1 - v.Qc; }, '{Q1} − {Qc}', 'avant-apres'),
+        rl('tan2', ['Q2', 'P'], function(v){ return v.Q2 / v.P; }, '{Q2} / {P}', 'avant-apres'),
+        rl('cos1', ['tan1'], function(v){ return Math.cos(Math.atan(v.tan1)); }, 'cos(arctan({tan1}))', 'qc', true),
+        rl('cos2', ['tan2'], function(v){ return Math.cos(Math.atan(v.tan2)); }, 'cos(arctan({tan2}))', 'qc', true),
+        rl('S1', ['P', 'Q1'], function(v){ return Math.sqrt(v.P * v.P + v.Q1 * v.Q1); }, '√({P}² + {Q1}²)', 'avant-apres'),
+        rl('S2', ['P', 'Q2'], function(v){ return Math.sqrt(v.P * v.P + v.Q2 * v.Q2); }, '√({P}² + {Q2}²)', 'avant-apres'),
+        rl('w', ['f'], function(v){ return 2 * Math.PI * v.f; }, '2 × π × {f}', 'condensateurs'),
+        rl('C', ['Qc', 'U', 'w'], function(v){ return v.Qc * 1000 / ((tr ? 3 : 1) * v.U * v.U * v.w) * 1e6; }, '{Qc} × 1000 / (' + (tr ? '3 × ' : '') + '{U}² × {w}) × 10⁶', 'condensateurs'),
+        mono ? rl('Ic', ['Qc', 'U'], function(v){ return v.Qc * 1000 / v.U; }, '{Qc} × 1000 / {U}', 'courant-batterie')
+             : rl('Ic', ['Qc', 'U'], function(v){ return v.Qc * 1000 / (Math.sqrt(3) * v.U); }, '{Qc} × 1000 / (' + SQ3 + ' × {U})', 'courant-batterie')
+      ];
+    },
+    ex: { P: '521,553', Q1: '310,893', tan2: '0,4', U: '400', f: '50' }
+  }
+};
+var SV = {};
+function svSt(calc){
+  if (!SV[calc]) { var S = RZ_SOLV[calc], o = {}; (S.opts || []).forEach(function(op){ o[op.id] = op.ch[0][0]; }); SV[calc] = { o: o, k: {}, open: {} }; }
+  return SV[calc];
+}
+function svFmt(x){
+  if (!isFinite(x)) return '—';
+  var a = Math.abs(x), d = a >= 1000 ? 1 : a >= 100 ? 2 : a >= 1 ? 3 : 4;
+  return (+x.toFixed(d)).toLocaleString('fr-FR', { maximumFractionDigits: d });
+}
+function svVar(S, id){ for (var i = 0; i < S.vars.length; i++) if (S.vars[i].id === id) return S.vars[i]; return { id: id, sym: id, nom: '', u: '' }; }
+function svOptOn(op, o){ if (!op.si) return true; return Object.keys(op.si).every(function(k){ return o[k] === op.si[k]; }); }
+function svSolve(S, st){
+  var v = {}, steps = {}, order = [], rels = S.rel(st.o);
+  Object.keys(st.k).forEach(function(id){ var x = rzNum(st.k[id]); if (String(st.k[id]).trim() && isFinite(x)) v[id] = x; });
+  var known = Object.keys(v), changed = true, guard = 0;
+  while (changed && guard++ < 60) {
+    changed = false;
+    rels.forEach(function(r){
+      if (v[r.o] !== undefined) return;
+      if (!r.i.every(function(id){ return v[id] !== undefined; })) return;
+      var x = r.f(v); if (!isFinite(x)) return;
+      v[r.o] = x; steps[r.o] = r; order.push(r.o); changed = true;
+    });
+  }
+  return { v: v, steps: steps, order: order, known: known };
+}
+function svChain(res, id, acc){ acc = acc || []; var r = res.steps[id]; if (!r) return acc; r.i.forEach(function(k){ svChain(res, k, acc); }); if (acc.indexOf(id) < 0) acc.push(id); return acc; }
+function svFill(S, t, v){ return t.replace(/\{(\w+)\}/g, function(_, id){ if (!v) return svVar(S, id).sym; var x = v[id]; return x < 0 ? '(' + svFmt(x) + ')' : svFmt(x); }); }
+function svStep(S, res, id, k){
+  var r = res.steps[id], va = svVar(S, id);
+  return '<div class="sv-step"><i>' + k + '</i><span><b>' + va.sym + '</b> = ' + svFill(S, r.t) + ' = ' + svFill(S, r.t, res.v) + ' = <b>' + svFmt(res.v[id]) + (va.u ? ' ' + va.u : '') + '</b>' +
+    (r.comp ? ' <small class="comp-tag">💡 Complément</small>' : '') + '</span></div>';
+}
+function svOutHtml(calc, c){
+  var S = RZ_SOLV[calc], st = svSt(calc), res = svSolve(S, st);
+  if (!res.known.length) return '<p class="rz-priv">Remplis ce que l\'énoncé te donne (au moins 2 valeurs) : le site calcule tout ce qu\'il peut avec les formules de ton cours.</p>';
+  if (!res.order.length) return '<p class="rz-priv">Il manque encore des valeurs pour calculer quelque chose. Ajoute une donnée de l\'énoncé.</p>';
+  var html = '<div class="sv-list">' + res.order.map(function(id){
+    var va = svVar(S, id), op = !!st.open[id], ch = svChain(res, id);
+    return '<div class="sv-res' + (op ? ' open' : '') + '"><button type="button" class="sv-row" data-svd="' + id + '" aria-expanded="' + op + '"><span><b>' + va.sym + '</b> <small>' + esc(va.nom) + '</small></span><b class="v">' + svFmt(res.v[id]) + (va.u ? ' ' + va.u : '') + '</b><span class="go" aria-hidden="true">›</span></button>' +
+      '<div class="sv-steps"' + (op ? '' : ' hidden') + '>' + ch.map(function(x, k){ return svStep(S, res, x, k + 1); }).join('') + '</div></div>';
+  }).join('') + '</div><p class="sv-hint">Touche un résultat pour voir le calcul pas à pas.</p>';
+  var cks = (S.checks || []).filter(function(ck){ return ck.i.every(function(id){ return res.v[id] !== undefined; }); });
+  if (cks.length) html += cks.map(function(ck){ var ok = ck.ok(res.v); return '<div class="sv-check ' + (ok ? 'ok' : 'ko') + '"><b>' + (ok ? '✅ ' + ck.oui : '❌ ' + ck.non) + '</b><span>' + ck.t(res.v, svFmt) + '</span></div>'; }).join('');
+  var used = {}, pg = [];
+  res.order.forEach(function(id){ used[res.steps[id].n] = 1; });
+  (c.notions || []).forEach(function(n){ if (used[n.id]) (n.pieges || []).forEach(function(p){ if (pg.indexOf(p) < 0) pg.push(p); }); });
+  if (pg.length) html += '<div class="sv-piege"><p class="lbl">⚠️ Pièges du cours</p><ul class="pieges">' + pg.slice(0, 4).map(function(p){ return '<li>' + p + '</li>'; }).join('') + '</ul></div>';
+  html += '<button type="button" class="btn primary sv-copy" data-svcopy>📋 Copier la rédaction pour ma copie</button>';
+  return html;
+}
+function svPlaceholders(calc){
+  var S = RZ_SOLV[calc], res = svSolve(S, svSt(calc));
+  app.querySelectorAll('[data-sv]').forEach(function(inp){ var id = inp.getAttribute('data-sv'); inp.placeholder = res.steps[id] ? '= ' + svFmt(res.v[id]) : '?'; inp.closest('.sv-in').classList.toggle('found', !!res.steps[id]); });
+}
+function svView(m, c, i){
+  var calc = c.calc, S = RZ_SOLV[calc], st = svSt(calc);
+  setAccent(m.couleur);
+  setCrumbs([['Cours', '#'], [m.nom, '#' + m.id], [c.titre, '#' + K(m.id, c.id)], ['Calculatrice', '#' + K(m.id, c.id, 'calc')]]);
+  var opts = (S.opts || []).filter(function(op){ return svOptOn(op, st.o); }).map(function(op){
+    return '<div class="sv-opt"><span class="lbl">' + op.lab + '</span><div class="xp-chips">' + op.ch.map(function(ch){ var on = st.o[op.id] === ch[0]; return '<button type="button" class="xp-chip' + (on ? ' on' : '') + '" data-svo="' + op.id + ':' + ch[0] + '" aria-pressed="' + on + '">' + ch[1] + '</button>'; }).join('') + '</div></div>';
+  }).join('');
+  var used = {}; S.rel(st.o).forEach(function(r){ used[r.o] = 1; r.i.forEach(function(x){ used[x] = 1; }); });
+  app.innerHTML = '<section class="head"><span class="head-ico" aria-hidden="true">🧮</span><div class="head-txt"><span class="num">' + chapLabel(c, i) + ' · Calculatrice</span><h1>' + esc(c.titre) + '</h1>' +
+    '<p class="resume">Remplis ce que l\'énoncé te donne, le site trouve le reste avec les formules de ton cours.</p></div></section>' +
+    (opts ? '<section class="card sv-opts">' + opts + '</section>' : '') +
+    '<section class="card"><div class="sv-head"><h2>✍️ Je connais</h2><div><button type="button" class="btn" data-svex>📘 Exemple</button><button type="button" class="btn" data-svclr>🧹 Effacer</button></div></div>' +
+    '<div class="sv-grid">' + S.vars.filter(function(va){ return used[va.id]; }).map(function(va){
+      return '<label class="sv-in"><span class="s"><b>' + va.sym + '</b><small>' + esc(va.nom) + '</small></span><span class="f"><input data-sv="' + va.id + '" inputmode="decimal" autocomplete="off" value="' + esc(st.k[va.id] || '') + '" placeholder="?">' + (va.u ? '<em>' + va.u + '</em>' : '') + '</span></label>';
+    }).join('') + '</div></section>' +
+    '<section class="card"><h2>🔎 Le site a trouvé</h2><div id="sv-out">' + svOutHtml(calc, c) + '</div></section>' +
+    (calc === 'bilan' && RZ_CALCS.bilan ? '<section class="card"><h2>➕ Plusieurs récepteurs</h2><div class="rz-calc" id="rz-calc"></div></section>' : '');
+  svPlaceholders(calc);
+  if (calc === 'bilan') { var el = document.getElementById('rz-calc'); if (el) RZ_CALCS.bilan(el); }
+}
+function svCur(){ var r = route(); var p = (r.key || '').split('--'); var m = mat(p[0]); if (!m) return null; var c = null; m.chapitres.forEach(function(x){ if (x.id === p[1]) c = x; }); return c && RZ_SOLV[c.calc] ? c : null; }
+app.addEventListener('input', function(e){
+  var id = e.target.getAttribute && e.target.getAttribute('data-sv'); if (!id) return;
+  var c = svCur(); if (!c) return;
+  svSt(c.calc).k[id] = e.target.value;
+  document.getElementById('sv-out').innerHTML = svOutHtml(c.calc, c);
+  svPlaceholders(c.calc);
+});
+app.addEventListener('click', function(e){
+  var t = e.target, d;
+  if (!t.closest('[data-svo],[data-svd],[data-svex],[data-svclr],[data-svcopy]')) return;
+  var c = svCur(); if (!c) return;
+  var st = svSt(c.calc), S = RZ_SOLV[c.calc];
+  if ((d = t.closest('[data-svo]'))) { var kv = d.getAttribute('data-svo').split(':'); st.o[kv[0]] = kv[1]; redraw(function(){ route().draw(); }); return; }
+  if ((d = t.closest('[data-svd]'))) { var id = d.getAttribute('data-svd'); st.open[id] = !st.open[id]; var box = d.parentNode.querySelector('.sv-steps'); box.hidden = !st.open[id]; d.parentNode.classList.toggle('open', st.open[id]); d.setAttribute('aria-expanded', String(st.open[id])); return; }
+  if (t.closest('[data-svex]')) { st.k = Object.assign({}, S.ex); redraw(function(){ route().draw(); }); return; }
+  if (t.closest('[data-svclr]')) { st.k = {}; st.open = {}; redraw(function(){ route().draw(); }); return; }
+  if ((d = t.closest('[data-svcopy]'))) {
+    var res = svSolve(S, st), tmp = document.createElement('div');
+    var lines = res.order.map(function(id){ var va = svVar(S, id), r = res.steps[id]; return va.sym + ' = ' + svFill(S, r.t) + ' = ' + svFill(S, r.t, res.v) + ' = ' + svFmt(res.v[id]) + (va.u ? ' ' + va.u : ''); });
+    tmp.innerHTML = lines.join('\n').replace(/<sub>/g, '').replace(/<\/sub>/g, '');
+    var txt = tmp.textContent;
+    var done = function(){ d.textContent = '✅ Copié !'; setTimeout(function(){ d.textContent = '📋 Copier la rédaction pour ma copie'; }, 1800); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, function(){ prompt('Copie ce texte :', txt); });
+    else prompt('Copie ce texte :', txt);
+  }
+});
+function viewCalculs(){
+  setAccent(null); setCrumbs([['Calculatrices', '#calculs']]);
+  var list = openChapters().filter(function(x){ return x.c.calc && (RZ_SOLV[x.c.calc] || RZ_CALCS[x.c.calc]); }).map(function(x){
+    return rzLi(x.m.icone, esc(x.c.titre), RZ_SOLV[x.c.calc] ? 'Je remplis, le site trouve le reste' : 'Calculateur', '', '#' + K(x.m.id, x.c.id, 'calc'));
+  }).join('');
+  app.innerHTML = rzHubHead('🧮', 'Calculatrices') + '<section class="card"><p class="sub" style="margin:0 0 12px">Uniquement les formules de tes cours. Tu tapes les valeurs de l\'énoncé, tu vois chaque étape du calcul.</p>' +
+    (list ? '<div class="rz-list">' + list + '</div>' : '<p class="rz-priv">Pas encore de calculatrice.</p>') + '</section>';
+}
+
+/* ---------------- 💬 Questions à la classe ---------------- */
+var QA = { db: null, me: null, nom: '', admin: false, q: [], r: [], ok: false, sig: '', form: null, tab: 'sans', err: '', busy: false };
+var QA_TYPES = [['calcul', '🧮 Un calcul'], ['cours', '📖 Le cours'], ['exo', '📝 Un exo']];
+async function qaInit(){
+  if (window.BTS_HORS_LIGNE) return;
+  try {
+    var caps = await Promise.all([window.claude.use('db'), window.claude.use('user')]), db = caps[0], u = caps[1];
+    if (!db || !u) return;
+    var me = await u.me(); QA.db = db; QA.me = me.id; QA.nom = me.name || 'Élève'; QA.admin = !!me.isOwner;
+    db.collection('questions').onSnapshot(function(s){ QA.q = s.docs.map(function(d){ return Object.assign({ id: d.id }, d.data()); }); QA.ok = true; qaRefresh(); }, function(){});
+    db.collection('reponses').onSnapshot(function(s){ QA.r = s.docs.map(function(d){ return Object.assign({ id: d.id }, d.data()); }); qaRefresh(); }, function(){});
+  } catch(e) {}
+}
+function qaRep(qid){ return QA.r.filter(function(r){ return r.q === qid; }).sort(function(a, b){ return (b.valide ? 1 : 0) - (a.valide ? 1 : 0) || a.date - b.date; }); }
+function qaSans(){ return QA.q.filter(function(q){ return !qaRep(q.id).length; }); }
+function qaColor(id){ var h = 0; String(id).split('').forEach(function(ch){ h = (h * 31 + ch.charCodeAt(0)) % 360; }); return 'hsl(' + h + ' 70% 68%)'; }
+function qaAv(id, nom){ return '<span class="qa-av" style="background:' + qaColor(id) + '">' + esc((nom || '?').trim().charAt(0).toUpperCase()) + '</span>'; }
+function qaWhere(q){
+  if (!q.m) return '<span class="qa-tag">💬 Question générale</span>';
+  return '<a class="qa-tag" href="#' + esc(q.n ? K(q.m, q.c, q.n) : K(q.m, q.c)) + '">' + esc(q.lieu || 'Voir la notion') + '</a>';
+}
+function qaFormHtml(kind, target, withPlace){
+  var f = QA.form || {};
+  var place = '';
+  if (withPlace) {
+    place = '<label class="lbl" for="qa-place" style="margin-top:12px;display:block">C\'est sur quel chapitre ?</label><select id="qa-place" class="qa-sel"><option value="">— Question générale —</option>' +
+      openChapters().map(function(x){ var v = x.m.id + '|' + x.c.id; return '<option value="' + v + '"' + (f.place === v ? ' selected' : '') + '>' + esc(x.m.nom + ' · ' + x.c.titre) + '</option>'; }).join('') + '</select>';
+  }
+  return '<div class="qa-form" data-qaform="' + kind + '">' +
+    '<textarea id="qa-txt" maxlength="1000" rows="4" placeholder="' + (kind === 'q' ? 'Explique ce que tu ne comprends pas…' : 'Écris ta réponse…') + '">' + esc(f.txt || '') + '</textarea>' +
+    (kind === 'q' ? '<p class="lbl" style="margin-top:10px">Ce qui bloque</p><div class="xp-chips">' + QA_TYPES.map(function(t){ return '<button type="button" class="xp-chip' + ((f.type || 'cours') === t[0] ? ' on' : '') + '" data-qatype="' + t[0] + '">' + t[1] + '</button>'; }).join('') + '</div>' + place : '') +
+    (QA.err ? '<p class="form-err">' + esc(QA.err) + '</p>' : '') +
+    '<div class="qa-btns"><button type="button" class="btn primary" data-qasend="' + esc(target || '') + '"' + (QA.busy ? ' disabled' : '') + '>' + (QA.busy ? 'Envoi…' : kind === 'q' ? 'Envoyer à la classe' : 'Envoyer ma réponse') + '</button><button type="button" class="btn" data-qacancel>Annuler</button></div>' +
+    (kind === 'q' ? '<p class="qa-note">Visible par toute la classe · un admin peut supprimer</p>' : '') + '</div>';
+}
+function qaQuestionHtml(q, showWhere){
+  var reps = qaRep(q.id), mine = q.par === QA.me, f = QA.form;
+  var html = '<article class="qa"><div class="qa-who">' + qaAv(q.par, q.nom) + '<b>' + esc(q.nom || 'Élève') + '</b><span>· ' + rzAgo(q.date) + '</span>' +
+    (q.type ? '<span class="qa-kind">' + ((QA_TYPES.filter(function(t){ return t[0] === q.type; })[0] || ['', ''])[1]) + '</span>' : '') +
+    ((mine || QA.admin) ? '<button type="button" class="qa-x" data-qadelq="' + q.id + '" aria-label="Supprimer la question">🗑</button>' : '') + '</div>' +
+    '<p class="qa-txt">' + txtBr(q.texte) + '</p>' + (showWhere ? '<div class="qa-meta">' + qaWhere(q) + '</div>' : '');
+  html += reps.map(function(r){
+    return '<div class="qa-rep' + (r.valide ? ' ok' : '') + '"><div class="qa-who">' + qaAv(r.par, r.nom) + '<b>' + esc(r.nom || 'Élève') + '</b><span>· ' + rzAgo(r.date) + '</span>' +
+      (r.valide ? '<span class="qa-ok">✅ Validée</span>' : '') +
+      (QA.admin ? '<button type="button" class="qa-x" data-qaval="' + r.id + '">' + (r.valide ? '↩︎ Retirer' : '✅ Valider') + '</button>' : '') +
+      ((r.par === QA.me || QA.admin) ? '<button type="button" class="qa-x" data-qadelr="' + r.id + '" aria-label="Supprimer la réponse">🗑</button>' : '') + '</div><p class="qa-txt">' + txtBr(r.texte) + '</p></div>';
+  }).join('');
+  if (f && f.kind === 'r' && f.q === q.id) html += qaFormHtml('r', q.id);
+  else html += '<div class="qa-meta">' + (reps.length ? '💬 ' + plural(reps.length, 'réponse') : '💬 Pas encore de réponse') + ' · <button type="button" class="qa-link" data-qarep="' + q.id + '">Répondre</button></div>';
+  return html + '</article>';
+}
+function qaNotionHtml(key, label){
+  if (!QA.db) return '<h2><span aria-hidden="true">❓</span>Questions de la classe</h2><p class="rz-priv">Connecte-toi à internet pour voir les questions de la classe.</p>';
+  var p = key.split('--'), list = QA.q.filter(function(q){ return q.m === p[0] && q.c === p[1] && q.n === p[2]; }).sort(function(a, b){ return b.date - a.date; });
+  var f = QA.form;
+  return '<h2><span aria-hidden="true">❓</span>Questions de la classe' + (list.length ? ' <span class="qa-count">' + list.length + '</span>' : '') + '</h2>' +
+    (list.length ? list.map(function(q){ return qaQuestionHtml(q, false); }).join('') : (QA.ok ? '<p class="rz-priv">Pas encore de question sur cette notion.</p>' : '<p class="rz-priv">Chargement…</p>')) +
+    (f && f.kind === 'q' && f.key === key ? qaFormHtml('q', key) : '<button type="button" class="qa-ask" data-qaask="' + esc(key) + '" data-qalieu="' + esc(label) + '">🙋 Je comprends pas un truc ici</button>');
+}
+function qaNotionBlock(m, c, n){
+  var key = K(m.id, c.id, n.id), label = m.icone + ' ' + c.titre + ' · ' + n.titre.replace(/<[^>]*>/g, '').replace(/\$[^$]*\$/g, '').trim();
+  QA.lieu = QA.lieu || {}; QA.lieu[key] = label;
+  return '<section class="card qa-card" id="qa-box" data-qakey="' + esc(key) + '">' + qaNotionHtml(key, label) + '</section>';
+}
+function viewEntraide(){
+  setAccent(null); setCrumbs([['Entraide', '#entraide']]);
+  var head = rzHubHead('💬', 'Entraide');
+  if (!QA.db) { app.innerHTML = head + empty('Pas de connexion', 'L\'entraide a besoin d\'internet pour charger les questions de la classe.'); return; }
+  var sans = qaSans(), mes = QA.q.filter(function(q){ return q.par === QA.me; });
+  var list = QA.tab === 'sans' ? sans : QA.tab === 'mes' ? mes : QA.q;
+  list = list.slice().sort(function(a, b){ return b.date - a.date; });
+  var tabs = [['sans', 'Sans réponse · ' + sans.length], ['toutes', 'Toutes · ' + QA.q.length], ['mes', 'Mes questions · ' + mes.length]];
+  var f = QA.form;
+  app.innerHTML = head + '<section class="card"><p class="sub" style="margin:0 0 12px">Les questions de toute la classe. Tu peux aussi en poser une depuis n\'importe quelle notion avec « 🙋 Je comprends pas ».</p>' +
+    '<div class="qa-tabs" role="tablist">' + tabs.map(function(t){ return '<button type="button" role="tab" class="' + (QA.tab === t[0] ? 'on' : '') + '" aria-selected="' + (QA.tab === t[0]) + '" data-qatab="' + t[0] + '">' + t[1] + '</button>'; }).join('') + '</div>' +
+    (f && f.kind === 'q' && f.key === '' ? qaFormHtml('q', '', true) : '<button type="button" class="qa-ask" data-qaask="" style="margin-top:12px">🙋 Poser une question</button>') + '</section>' +
+    '<section class="card qa-card" id="qa-box" data-qakey="">' + (list.length ? list.map(function(q){ return qaQuestionHtml(q, true); }).join('') :
+      '<p class="rz-priv">' + (!QA.ok ? 'Chargement…' : QA.tab === 'sans' ? 'Toutes les questions ont une réponse 🎉' : QA.tab === 'mes' ? 'Tu n\'as pas encore posé de question.' : 'Pas encore de question. Lance-toi !') + '</p>') + '</section>';
+}
+function qaRefresh(force){
+  var sig = JSON.stringify([QA.q, QA.r]);
+  if (!force && sig === QA.sig) return; QA.sig = sig;
+  var a = document.activeElement;
+  if (!force && a && a.id === 'qa-txt' && a.value) return;
+  var keep = document.getElementById('qa-txt'); if (keep && QA.form) QA.form.txt = keep.value;
+  if (lastKey === 'entraide') { var y = window.scrollY; redraw(viewEntraide); window.scrollTo(0, y); return; }
+  if (lastKey === 'reviser') { redraw(rzViewReviser); return; }
+  var box = document.getElementById('qa-box');
+  if (box && box.getAttribute('data-qakey')) { var k = box.getAttribute('data-qakey'); box.innerHTML = qaNotionHtml(k, (QA.lieu || {})[k] || ''); }
+}
+function qaErr(e){
+  var m = String((e && (e.message || e.details || e.code)) || e || '');
+  if (/row-level security|policy|42501/i.test(m)) return 'Le serveur refuse l\'envoi (un admin doit lancer le script SQL 05).';
+  if (/Failed to fetch|NetworkError/i.test(m)) return 'Pas de connexion internet.';
+  return 'Envoi impossible : ' + m;
+}
+async function qaSend(target){
+  var ta = document.getElementById('qa-txt'), txt = ta ? ta.value.trim() : '';
+  if (!txt) { if (ta) ta.focus(); return; }
+  var f = QA.form; QA.busy = true; QA.err = ''; f.txt = ta.value; qaRefresh(true);
+  try {
+    if (f.kind === 'q') {
+      var d = { texte: txt.slice(0, 1000), type: f.type || 'cours', par: QA.me, nom: QA.nom, date: Date.now() };
+      var key = f.key;
+      if (!key) { var pl = document.getElementById('qa-place'); var v = pl ? pl.value : f.place || ''; if (v) { var pv = v.split('|'); d.m = pv[0]; d.c = pv[1]; var mm = mat(pv[0]); mm.chapitres.forEach(function(c){ if (c.id === pv[1]) d.lieu = mm.icone + ' ' + c.titre; }); } }
+      else { var p = key.split('--'); d.m = p[0]; d.c = p[1]; d.n = p[2]; d.lieu = (QA.lieu || {})[key] || ''; }
+      var ref = await QA.db.collection('questions').add(d);
+      QA.q.push(Object.assign({ id: ref.id }, d));
+    } else {
+      var rd = { q: target, texte: txt.slice(0, 1000), par: QA.me, nom: QA.nom, date: Date.now() };
+      var rr = await QA.db.collection('reponses').add(rd);
+      QA.r.push(Object.assign({ id: rr.id }, rd));
+    }
+    QA.form = null; QA.busy = false; qaRefresh(true);
+  } catch(e) { QA.busy = false; QA.err = qaErr(e); qaRefresh(true); }
+}
+app.addEventListener('click', async function(e){
+  var t = e.target, d;
+  if (!t.closest('[data-qaask],[data-qarep],[data-qasend],[data-qacancel],[data-qatype],[data-qatab],[data-qaval],[data-qadelq],[data-qadelr]')) return;
+  if ((d = t.closest('[data-qatab]'))) { QA.tab = d.getAttribute('data-qatab'); redraw(viewEntraide); return; }
+  if ((d = t.closest('[data-qaask]'))) { QA.form = { kind: 'q', key: d.getAttribute('data-qaask'), type: 'cours' }; QA.err = ''; qaRefresh(true); var x = document.getElementById('qa-txt'); if (x) x.focus(); return; }
+  if ((d = t.closest('[data-qarep]'))) { QA.form = { kind: 'r', q: d.getAttribute('data-qarep') }; QA.err = ''; qaRefresh(true); var y = document.getElementById('qa-txt'); if (y) y.focus(); return; }
+  if ((d = t.closest('[data-qatype]'))) { var ta = document.getElementById('qa-txt'); if (ta) QA.form.txt = ta.value; var pl = document.getElementById('qa-place'); if (pl) QA.form.place = pl.value; QA.form.type = d.getAttribute('data-qatype'); qaRefresh(true); return; }
+  if (t.closest('[data-qacancel]')) { QA.form = null; QA.err = ''; qaRefresh(true); return; }
+  if ((d = t.closest('[data-qasend]'))) { if (!QA.busy) qaSend(d.getAttribute('data-qasend')); return; }
+  try {
+    if ((d = t.closest('[data-qaval]'))) {
+      var r = QA.r.filter(function(x){ return x.id === d.getAttribute('data-qaval'); })[0]; if (!r) return;
+      var data = Object.assign({}, r); delete data.id; data.valide = !r.valide;
+      await QA.db.doc('reponses/' + r.id).set(data); r.valide = data.valide; qaRefresh(true); return;
+    }
+    if ((d = t.closest('[data-qadelq]'))) {
+      if (!confirm('Supprimer cette question ?')) return;
+      var id = d.getAttribute('data-qadelq'); await QA.db.doc('questions/' + id).delete();
+      QA.q = QA.q.filter(function(x){ return x.id !== id; }); qaRefresh(true); return;
+    }
+    if ((d = t.closest('[data-qadelr]'))) {
+      if (!confirm('Supprimer cette réponse ?')) return;
+      var rid = d.getAttribute('data-qadelr'); await QA.db.doc('reponses/' + rid).delete();
+      QA.r = QA.r.filter(function(x){ return x.id !== rid; }); qaRefresh(true); return;
+    }
+  } catch(err) { alert(qaErr(err)); }
+});
+app.addEventListener('change', function(e){ if (e.target.id === 'qa-place' && QA.form) QA.form.place = e.target.value; });
+
 RZ_HUBNAME.membres = 'Membres';
 
 var SECTIONS = { formulaire: viewFormulaire, examen: viewExamen, annales: viewAnnales, taches: viewTaches, depots: viewDepots, tableau: viewTableau, calendrier: viewCalendar, cartes: viewCartes, minuteur: viewMinuteur, stats: viewStats, moyennes: viewMoyennes };
-SECTIONS.membres = viewMembres; SECTIONS.tableau = rzViewAccueil; SECTIONS.reviser = rzViewReviser; SECTIONS.organiser = rzViewOrganiser; SECTIONS.apparence = rzViewApparence;
+SECTIONS.membres = viewMembres; SECTIONS.express = viewExpress; SECTIONS.calculs = viewCalculs; SECTIONS.entraide = viewEntraide; SECTIONS.tableau = rzViewAccueil; SECTIONS.reviser = rzViewReviser; SECTIONS.organiser = rzViewOrganiser; SECTIONS.apparence = rzViewApparence;
 // bulle d'information des graphiques
 var tipEl = null;
 function showTip(el){
@@ -4271,6 +4924,7 @@ async function boot(){
   rzPresenceInit();
   rzCommunInit();
   mbInit();
+  qaInit();
 }
 boot();
 })();
