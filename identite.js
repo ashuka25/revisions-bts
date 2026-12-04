@@ -117,13 +117,16 @@
       ins.addEventListener('click', async function(e){
         e.stopPropagation();
         var r = await window.BTSINSTALL.lancer();
-        if (r === 'ios') {
+        var AIDES = {
+          ios: ['Sur iPhone / iPad (Safari) :', '1. Touche le bouton Partager (carré avec une flèche ↑)', '2. Choisis « Sur l\'écran d\'accueil »', '3. Touche « Ajouter »'],
+          android: ['Sur Android :', 'Chrome : touche ⋮ en haut à droite → « Installer l\'application » (ou « Ajouter à l\'écran d\'accueil »)', 'Samsung Internet : menu ≡ → « Ajouter la page à » → « Écran d\'accueil »', 'Si rien n\'apparaît : recharge la page, attends 5 secondes et réessaie'],
+          pc: ['Sur ordinateur :', 'Chrome ou Edge : clique l\'icône d\'installation au bout de la barre d\'adresse (écran avec une flèche ↓)', 'ou menu ⋮ → « Caster, enregistrer et partager » → « Installer la page en tant qu\'application »', 'Firefox ne sait pas installer les sites : utilise Chrome ou Edge']
+        };
+        if (AIDES[r]) {
           var aide = el('div', 'idios');
-          aide.appendChild(el('b', null, 'Sur iPhone / iPad (Safari) :'));
-          aide.appendChild(el('span', null, '1. Touche le bouton Partager (carré avec une flèche ↑)'));
-          aide.appendChild(el('span', null, '2. Choisis « Sur l\'écran d\'accueil »'));
-          aide.appendChild(el('span', null, '3. Touche « Ajouter »'));
+          AIDES[r].forEach(function(l, i){ aide.appendChild(el(i ? 'span' : 'b', null, l)); });
           ins.replaceWith(aide);
+          if (window.innerWidth < 900) { var rr = anchor.getBoundingClientRect(); pop.style.top = Math.max(8, rr.top - pop.offsetHeight - 12) + 'px'; }
         } else { closePop(); }
       });
       pop.appendChild(ins);

@@ -259,10 +259,11 @@
   window.BTSINSTALL = {
     installee: function(){ return (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true; },
     ios: function(){ return /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); },
-    possible: function(){ return !this.installee() && (!!installEvt || this.ios()); },
+    possible: function(){ return !this.installee(); },
     lancer: async function(){
       if (installEvt) { installEvt.prompt(); try { await installEvt.userChoice; } catch(e) {} installEvt = null; return 'ok'; }
-      return this.ios() ? 'ios' : 'non';
+      if (this.ios()) return 'ios';
+      return /android/i.test(navigator.userAgent) ? 'android' : 'pc';
     }
   };
   function pastilleHorsLigne(){
