@@ -107,7 +107,7 @@
     });
     pop.appendChild(ul);
     if (ME.role === 'own') {
-      pop.appendChild(el('p', 'idpop-n', '👥 Les comptes et les rôles se gèrent dans Supabase (table « profils »).'));
+      var lm = el('a', 'idlink', '🛡️ Gérer les membres et leurs droits ›'); lm.href = '#membres'; lm.addEventListener('click', function(){ closePop(); }); pop.appendChild(lm);
     } else if (driveUrl()) {
       var a = el('a', 'idlink', '📁 Déposer un cours (dossier Drive) ›'); a.href = driveUrl(); a.target = '_blank'; a.rel = 'noopener';
       pop.appendChild(a);

@@ -1290,6 +1290,30 @@ html[data-btn="glass"] .top{background:linear-gradient(180deg,rgba(255,255,255,.
 .rz-pml b{color:var(--c)}
 .rz-pnote{margin:4px 0 8px;font-size:12.5px;color:var(--muted)}
 .rz-plink{border:0;background:none;color:var(--c);text-decoration:underline;font:inherit;font-size:12.5px;cursor:pointer;padding:2px}
+/* ================= Membres (admins) ================= */
+#rail-membres.mb-off{display:none !important}
+.mb-sub{justify-self:start;align-self:flex-start;display:inline-block;margin:-4px 0 0;padding:4px 12px;border-radius:999px;font-size:13px;color:var(--muted);background:rgba(13,17,24,.88);border:1px solid var(--line)}
+.mb-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mb-kpi b{display:block;font-family:var(--font-display);font-size:26px;line-height:1.1}.mb-kpi span{font-size:13px;color:var(--muted)}
+.mb-tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.mb-tools input{flex:1 1 220px;min-width:0;height:40px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--text);font:inherit;font-size:15px}
+.mb-wrap{overflow-x:auto}
+.mb-tab{width:100%;border-collapse:collapse;font-size:14px;min-width:560px}
+.mb-tab th{text-align:left;font-size:12px;color:var(--muted);font-weight:700;padding:8px 10px;border-bottom:1px solid rgba(255,255,255,.1)}
+.mb-tab td{padding:9px 10px;border-bottom:1px solid rgba(255,255,255,.06);vertical-align:middle}
+.mb-tab tr.mb-adm td:first-child{box-shadow:inset 3px 0 0 #FFC43C}
+.mb-who{display:flex;align-items:center;gap:10px;min-width:0}.mb-who small{display:block;font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.mb-av{width:32px;height:32px;flex:none;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#111}
+.mb-moi{font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;background:rgba(255,255,255,.12);color:var(--muted);vertical-align:1px}
+.mb-sel{height:34px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--text);padding:0 8px;font:inherit;font-size:13px}
+.mb-sel option{background:#141920}
+.mb-ico{width:34px;height:34px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--text);cursor:pointer}
+.mb-ren{display:flex;gap:6px;align-items:center}.mb-ren input{height:32px;width:150px;padding:0 8px;border-radius:8px;border:1px solid var(--line);background:rgba(255,255,255,.08);color:var(--text);font:inherit}
+.mb-ren button{width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--text);cursor:pointer}.mb-ren .mb-ok{background:#4FD67A;color:#111;border-color:#4FD67A}
+.mb-conf td{background:rgba(255,181,71,.10);font-size:13px}.mb-conf .btn{height:32px;font-size:13px;margin-left:6px}
+.mb-none{color:var(--muted);text-align:center;padding:16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:640px){ .mb-kpi b{font-size:20px} }
 </style>
 
 
@@ -1360,6 +1384,7 @@ window.MathJax = {
   <a class="xtra" href="#moyennes" data-nav="moyennes"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"></circle><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"></path></svg><span class="lab" style="--k:10">Moyennes</span></a>
   <a href="#reviser" data-nav="reviser"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle><circle cx="12" cy="12" r="1.5"></circle></svg><span class="lab" style="--k:2">Réviser</span></a>
   <a href="#organiser" data-nav="organiser"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg><span class="lab" style="--k:3">Organiser</span></a>
+  <a href="#membres" data-nav="membres" id="rail-membres" class="mb-off"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg><span class="lab" style="--k:4">Membres</span></a>
   <button type="button" class="rail-more" id="rail-more" aria-expanded="false" aria-label="Plus de sections"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"></circle><circle cx="12" cy="12" r="2"></circle><circle cx="19" cy="12" r="2"></circle></svg><span class="lab">Plus</span></button>
 </nav>
 
@@ -3188,6 +3213,7 @@ function rzPresenceUI(){
 /* ---- les 3 pages « hub » ---- */
 /* Icônes des tuiles : dessins au trait comme la barre latérale (au lieu des emojis) */
 var RZ_ICO = {
+  '🛡': '<path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"></path><path d="M9 12l2 2 4-4"></path>',
   '📚': '<rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect>',
   '🧠': '<circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle><circle cx="12" cy="12" r="1.5"></circle>',
   '📅': '<rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path>',
@@ -3200,7 +3226,7 @@ var RZ_ICO = {
   '📤': '<path d="M12 15V3M7 8l5-5 5 5M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"></path>',
   '🎨': '<path d="M12 3a9 9 0 1 0 0 18c.9 0 1.5-.7 1.5-1.5 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.8.7-1.5 1.5-1.5H16a5 5 0 0 0 5-5c0-4.3-4-7.8-9-7.8z"></path><circle cx="7.5" cy="11.5" r="1"></circle><circle cx="10" cy="7.5" r="1"></circle><circle cx="14.5" cy="7.5" r="1"></circle><circle cx="17" cy="11.5" r="1"></circle>'
 };
-var RZ_ICOC = { '📚': '#FF6A1A', '🧠': '#A78BFA', '📅': '#4F8CFF', '🃏': '#F5B400', '📝': '#FF5A5F', '✅': '#4FD67A', '⏱': '#2DD4BF', '📈': '#F472B6', '📊': '#5B8CFF', '📤': '#FF8A3D', '🎨': '#C084FC' };
+var RZ_ICOC = { '🛡': '#FFC43C', '📚': '#FF6A1A', '🧠': '#A78BFA', '📅': '#4F8CFF', '🃏': '#F5B400', '📝': '#FF5A5F', '✅': '#4FD67A', '⏱': '#2DD4BF', '📈': '#F472B6', '📊': '#5B8CFF', '📤': '#FF8A3D', '🎨': '#C084FC' };
 function rzIco(e){ var k = String(e).replace(/️/g, ''), p = RZ_ICO[k]; return p ? '<span class="rz-logo" style="--lc:' + (RZ_ICOC[k] || '#FF6A1A') + '"><svg class="rz-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + p + '</svg></span>' : e; }
 function rzHubTile(e, label, val, href){ return '<a class="rz-hub" href="' + href + '"><span class="e" aria-hidden="true">' + rzIco(e) + '</span><b>' + label + '</b><small>' + val + '</small></a>'; }
 function rzLi(e, title, sub, badge, href){
@@ -3737,8 +3763,136 @@ window.RZV = (function(){
   return { C: C, T: T, B: B, A: A, N: N, Ln: Ln, P: P, curve: curve, axes: axes, svg: svg, fig: fig, rich: rich };
 })();
 
+/* ================= Membres (vrai site) : réservé aux admins — liste, rôles, renommer =================
+   Les vraies protections sont dans Supabase (fonctions liste_membres / changer_role / renommer_membre). */
+var MB = { list: null, err: '', q: '', f: 'tous', admin: null, me: null, edit: null, confirm: null, busy: false };
+function mbSb(){ return window.BTSCOMPTE && window.BTSCOMPTE.sb ? window.BTSCOMPTE.sb() : null; }
+async function mbInit(){
+  try {
+    var u = window.claude && typeof window.claude.use === 'function' ? await window.claude.use('user') : null;
+    if (!u || !mbSb()) return;
+    MB.admin = await u.isOwner(); MB.me = await u.id();
+    var a = document.getElementById('rail-membres'); if (a) a.classList.toggle('mb-off', !MB.admin);
+    if (lastKey === 'membres') redraw(viewMembres);
+  } catch(e) {}
+}
+function mbErr(e){
+  var m = String((e && (e.message || e.details)) || e || '');
+  if (/dernier admin/.test(m)) return 'Impossible : il doit toujours rester au moins un admin.';
+  if (/reserve aux admins/.test(m)) return 'Réservé aux admins.';
+  if (/nom invalide/.test(m)) return 'Prénom invalide (1 à 30 caractères).';
+  if (/Failed to fetch|NetworkError/i.test(m)) return 'Pas de connexion internet.';
+  return 'Erreur : ' + m;
+}
+async function mbLoad(){
+  var sb = mbSb();
+  if (!sb) { MB.list = []; MB.err = 'Connexion au serveur impossible.'; return; }
+  try {
+    var r = await sb.rpc('liste_membres');
+    if (r.error) { MB.list = []; MB.err = mbErr(r.error); } else { MB.list = r.data || []; MB.err = ''; }
+  } catch(e) { MB.list = []; MB.err = mbErr(e); }
+}
+function mbCol(id){ var h = 0; id = String(id || ''); for (var i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) % 360; return 'hsl(' + h + ',65%,55%)'; }
+function mbQuand(ts){
+  if (!ts) return 'Jamais';
+  var d = new Date(ts), now = new Date(), min = Math.round((now - d) / 60000);
+  var hm = d.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
+  if (min < 2) return 'À l\'instant';
+  if (min < 60) return 'Il y a ' + min + ' min';
+  var j = Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - new Date(d.getFullYear(), d.getMonth(), d.getDate())) / 86400000);
+  if (j === 0) return 'Aujourd\'hui ' + hm;
+  if (j === 1) return 'Hier ' + hm;
+  if (j < 7) return 'Il y a ' + j + ' j';
+  return d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: d.getFullYear() === now.getFullYear() ? undefined : 'numeric' });
+}
+function mbDate(ts){ return ts ? new Date(ts).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' }) : '—'; }
+function mbNorm(s){ return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+function mbRows(){
+  var q = mbNorm(MB.q), L = (MB.list || []).filter(function(m){
+    if (MB.f === 'admin' && m.role !== 'admin') return false;
+    if (MB.f === 'eleve' && m.role !== 'eleve') return false;
+    return !q || mbNorm(m.pseudo).indexOf(q) >= 0 || mbNorm(m.email).indexOf(q) >= 0;
+  });
+  if (!L.length) return '<tr><td colspan="5" class="mb-none">Aucun membre ne correspond.</td></tr>';
+  return L.map(function(m){
+    var moi = m.id === MB.me, nom = m.pseudo || (m.email || '').split('@')[0] || '?';
+    var cellNom = MB.edit === m.id
+      ? '<form class="mb-ren" data-mbform="' + esc(m.id) + '"><input id="mb-nom" maxlength="30" value="' + esc(nom) + '" aria-label="Nouveau prénom"><button type="submit" class="mb-ok" aria-label="Enregistrer">✓</button><button type="button" class="mb-no" data-mbcancel aria-label="Annuler">✕</button></form>'
+      : '<b>' + esc(nom) + (moi ? ' <span class="mb-moi">toi</span>' : '') + '</b>';
+    var conf = MB.confirm === m.id
+      ? '<tr class="mb-conf"><td colspan="5">⚠️ Tu vas retirer <b>tes propres</b> droits admin : tu ne verras plus cette page. <button type="button" class="btn" data-mbyes="' + esc(m.id) + '">Confirmer</button> <button type="button" class="btn" data-mbcancel>Annuler</button></td></tr>' : '';
+    return '<tr' + (m.role === 'admin' ? ' class="mb-adm"' : '') + '><td><div class="mb-who"><span class="mb-av" style="background:' + mbCol(m.id) + '" aria-hidden="true">' + esc(nom.charAt(0).toUpperCase()) + '</span><div>' + cellNom + '<small>' + esc(m.email || '') + '</small></div></div></td>' +
+      '<td>' + esc(mbQuand(m.derniere_connexion)) + '</td><td>' + esc(mbDate(m.cree)) + '</td>' +
+      '<td><select class="mb-sel" data-mbrole="' + esc(m.id) + '" aria-label="Rôle de ' + esc(nom) + '"' + (MB.busy ? ' disabled' : '') + '><option value="admin"' + (m.role === 'admin' ? ' selected' : '') + '>👑 Admin</option><option value="eleve"' + (m.role !== 'admin' ? ' selected' : '') + '>🎓 Élève</option></select></td>' +
+      '<td><button type="button" class="mb-ico" data-mbedit="' + esc(m.id) + '" aria-label="Renommer ' + esc(nom) + '">✏️</button></td></tr>' + conf;
+  }).join('');
+}
+function viewMembres(){
+  setAccent(null); setCrumbs([['Membres', '#membres']]);
+  if (MB.admin === false) { app.innerHTML = empty('Réservé aux admins', 'Cette page n\'est visible que par les admins du site.'); return; }
+  if (MB.admin === null || MB.list === null) {
+    app.innerHTML = rzHubHead('🛡️', 'Membres') + '<section class="card"><p class="rz-priv">Chargement des membres…</p></section>';
+    if (MB.admin) mbLoad().then(function(){ if (lastKey === 'membres') redraw(viewMembres); });
+    return;
+  }
+  var L = MB.list, na = L.filter(function(m){ return m.role === 'admin'; }).length;
+  var semaine = L.filter(function(m){ return m.derniere_connexion && (Date.now() - new Date(m.derniere_connexion)) < 7 * 86400000; }).length;
+  function chip(v, t){ return '<button type="button" class="chip' + (MB.f === v ? ' on' : '') + '" data-mbf="' + v + '" aria-pressed="' + (MB.f === v) + '">' + t + '</button>'; }
+  app.innerHTML = rzHubHead('🛡️', 'Membres') +
+    '<p class="mb-sub">👑 Page visible seulement par les admins</p>' +
+    '<div class="mb-kpis"><div class="card mb-kpi"><b>' + L.length + '</b><span>comptes</span></div><div class="card mb-kpi"><b>' + na + '</b><span>admin' + (na > 1 ? 's' : '') + '</span></div><div class="card mb-kpi"><b>' + semaine + '</b><span>connectés cette semaine</span></div></div>' +
+    (MB.err ? '<div class="card warn"><p>' + esc(MB.err) + '</p></div>' : '') +
+    '<section class="card"><div class="mb-tools"><input id="mb-q" type="search" placeholder="🔎 Chercher un prénom ou un e-mail" value="' + esc(MB.q) + '" aria-label="Chercher un membre">' +
+      chip('tous', 'Tous') + chip('admin', '👑 Admins') + chip('eleve', '🎓 Élèves') + '</div>' +
+      '<div class="mb-wrap"><table class="mb-tab"><thead><tr><th>Membre</th><th>Dernière connexion</th><th>Inscrit le</th><th>Rôle</th><th><span class="sr">Renommer</span></th></tr></thead><tbody id="mb-rows">' + mbRows() + '</tbody></table></div>' +
+      '<p class="rz-priv">Il reste toujours au moins un admin. Pour supprimer un compte : Supabase → Authentication → Users.</p></section>';
+}
+async function mbRole(id, role){
+  var sb = mbSb(); if (!sb) return;
+  MB.busy = true; MB.confirm = null;
+  try {
+    var r = await sb.rpc('changer_role', { cible: id, nouveau: role });
+    if (r.error) { rzToast(mbErr(r.error)); }
+    else {
+      rzToast(role === 'admin' ? 'Passé admin 👑' : 'Repassé élève 🎓');
+      if (id === MB.me && role !== 'admin') { setTimeout(function(){ location.reload(); }, 800); return; }
+    }
+  } catch(e) { rzToast(mbErr(e)); }
+  MB.busy = false; await mbLoad(); if (lastKey === 'membres') redraw(viewMembres);
+}
+app.addEventListener('change', function(e){
+  var s = e.target.closest && e.target.closest('[data-mbrole]'); if (!s) return;
+  var id = s.getAttribute('data-mbrole'), role = s.value;
+  if (id === MB.me && role !== 'admin') { MB.confirm = id; redraw(viewMembres); return; }
+  mbRole(id, role);
+});
+app.addEventListener('click', function(e){
+  var t = e.target.closest ? e.target : null; if (!t) return;
+  var f = t.closest('[data-mbf]'); if (f) { MB.f = f.getAttribute('data-mbf'); redraw(viewMembres); return; }
+  var ed = t.closest('[data-mbedit]'); if (ed) { MB.edit = ed.getAttribute('data-mbedit'); redraw(viewMembres); var i = document.getElementById('mb-nom'); if (i) { i.focus(); i.select(); } return; }
+  if (t.closest('[data-mbcancel]')) { MB.edit = null; MB.confirm = null; redraw(viewMembres); return; }
+  var y = t.closest('[data-mbyes]'); if (y) { mbRole(y.getAttribute('data-mbyes'), 'eleve'); return; }
+});
+app.addEventListener('submit', async function(e){
+  var fm = e.target.closest && e.target.closest('[data-mbform]'); if (!fm) return;
+  e.preventDefault();
+  var id = fm.getAttribute('data-mbform'), nom = (document.getElementById('mb-nom') || {}).value || '';
+  var sb = mbSb(); if (!sb) return;
+  try {
+    var r = await sb.rpc('renommer_membre', { cible: id, nom: nom.trim() });
+    if (r.error) { rzToast(mbErr(r.error)); return; }
+    rzToast('Prénom modifié ✓');
+  } catch(x) { rzToast(mbErr(x)); return; }
+  MB.edit = null; await mbLoad(); if (lastKey === 'membres') redraw(viewMembres);
+});
+app.addEventListener('input', function(e){
+  if (e.target.id !== 'mb-q') return;
+  MB.q = e.target.value; var tb = document.getElementById('mb-rows'); if (tb) tb.innerHTML = mbRows();
+});
+RZ_HUBNAME.membres = 'Membres';
+
 var SECTIONS = { formulaire: viewFormulaire, examen: viewExamen, annales: viewAnnales, taches: viewTaches, depots: viewDepots, tableau: viewTableau, calendrier: viewCalendar, cartes: viewCartes, minuteur: viewMinuteur, stats: viewStats, moyennes: viewMoyennes };
-SECTIONS.tableau = rzViewAccueil; SECTIONS.reviser = rzViewReviser; SECTIONS.organiser = rzViewOrganiser; SECTIONS.apparence = rzViewApparence;
+SECTIONS.membres = viewMembres; SECTIONS.tableau = rzViewAccueil; SECTIONS.reviser = rzViewReviser; SECTIONS.organiser = rzViewOrganiser; SECTIONS.apparence = rzViewApparence;
 // bulle d'information des graphiques
 var tipEl = null;
 function showTip(el){
@@ -4099,6 +4253,7 @@ async function boot(){
   initEnvoi();
   rzPresenceInit();
   rzCommunInit();
+  mbInit();
 }
 boot();
 })();
