@@ -169,7 +169,7 @@
     search: async function(){ return []; },
     deconnexion: async function(){
       // ordinateur partagé : on efface la copie locale (tout est déjà sauvegardé en ligne)
-      try { ['bts-revisions-progression-v1', 'bts-revisions-progression-v1-owner', 'bts-derniere-notion'].forEach(function(k){ localStorage.removeItem(k); }); sessionStorage.removeItem('btsid-vu'); } catch(e) {}
+      try { ['bts-revisions-progression-v1', 'bts-revisions-progression-v1-owner', 'bts-revisions-progression-v1-attente', 'bts-derniere-notion'].forEach(function(k){ localStorage.removeItem(k); }); sessionStorage.removeItem('btsid-vu'); } catch(e) {}
       try { await sb.auth.signOut(); } catch(e) {}
       location.reload();
     }
@@ -249,9 +249,41 @@
   };
   window.BTSCOMPTE = { sb: function(){ return sb; }, deconnexion: USER.deconnexion };
 
+  /* ---------- appli installable + hors connexion ---------- */
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
+  }
+  var installEvt = null;
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); installEvt = e; });
+  window.addEventListener('appinstalled', function(){ installEvt = null; });
+  window.BTSINSTALL = {
+    installee: function(){ return (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true; },
+    ios: function(){ return /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); },
+    possible: function(){ return !this.installee() && (!!installEvt || this.ios()); },
+    lancer: async function(){
+      if (installEvt) { installEvt.prompt(); try { await installEvt.userChoice; } catch(e) {} installEvt = null; return 'ok'; }
+      return this.ios() ? 'ios' : 'non';
+    }
+  };
+  function pastilleHorsLigne(){
+    if (document.getElementById('hl-pill')) return;
+    var st = el('style'); st.textContent = '#hl-pill{position:fixed;z-index:250;left:50%;top:10px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;max-width:calc(100vw - 24px);padding:8px 14px;border-radius:999px;background:rgba(13,17,24,.96);border:1px solid rgba(255,181,71,.55);color:#FFD9A0;font:600 13px/1.3 system-ui,"Segoe UI",sans-serif;box-shadow:0 10px 30px -10px rgba(0,0,0,.8)}';
+    document.head.appendChild(st);
+    var p = el('div', null, '📴 Hors connexion : tu révises avec la copie de ton appareil. Tout sera synchronisé au retour d\'internet.'); p.id = 'hl-pill'; p.setAttribute('role', 'status');
+    document.body.appendChild(p);
+  }
+  function modeHorsLigne(){
+    window.BTS_HORS_LIGNE = true;
+    readyRes(false);
+    var go = function(){ pastilleHorsLigne(); };
+    if (document.body) go(); else document.addEventListener('DOMContentLoaded', go);
+    window.addEventListener('online', function(){ setTimeout(function(){ location.reload(); }, 800); });
+  }
+
   /* ---------- démarrage ---------- */
   async function demarrer(){
-    if (!window.supabase || !window.supabase.createClient) { readyRes(false); return; }
+    if (!navigator.onLine) { modeHorsLigne(); return; }
+    if (!window.supabase || !window.supabase.createClient) { modeHorsLigne(); return; }
     sb = window.supabase.createClient(SB_URL, SB_KEY, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, flowType: 'pkce' } });
     var resolu = false;
     sb.auth.onAuthStateChange(function(ev, s){

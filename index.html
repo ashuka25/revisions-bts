@@ -2,7 +2,15 @@
 <html lang="fr" data-fx="simple">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0B0E13">
+<link rel="icon" type="image/png" sizes="192x192" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Révisions BTS">
 <title>Révisions BTS Électrotechnique</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1451,6 +1459,13 @@ async function initCloud(){
     if (!uid) return;
     rzOwner(uid);
     cloudRef = db.doc('data/users/' + uid + '/progression');
+    var enAttente = false;
+    try { enAttente = localStorage.getItem(ATTENTE_KEY) === '1'; } catch(e) {}
+    if (enAttente && KEYS.some(function(k){ return Object.keys(state[k]).length; })) {
+      // révisé hors connexion : la copie de l'appareil est la plus récente, on l'envoie
+      scheduleSave(); setSync('lent');
+      return;
+    }
     var slow = setTimeout(function(){ setSync('lent'); }, 10000);
     var snap = await cloudRef.get();
     clearTimeout(slow);
@@ -1466,9 +1481,11 @@ async function initCloud(){
     setSync('cloud');
   } catch(e) { cloudRef = null; setSync('erreur'); }
 }
+var ATTENTE_KEY = LS_KEY + '-attente';
+function marquerAttente(on){ try { if (on) localStorage.setItem(ATTENTE_KEY, '1'); else localStorage.removeItem(ATTENTE_KEY); } catch(e) {} }
 function scheduleSave(){
   saveLocal();
-  if (!cloudRef) return;
+  if (!cloudRef) { if (window.BTS_HORS_LIGNE) marquerAttente(true); return; }
   clearTimeout(saveTimer);
   saveTimer = setTimeout(flush, 700);
 }
@@ -1477,8 +1494,8 @@ async function flush(){
   writing = true;
   try { var payload = { maj: Date.now() };
     KEYS.forEach(function(k){ payload[k] = state[k]; });
-    await cloudRef.set(payload); setSync('cloud'); }
-  catch(e) { setSync('erreur'); }
+    await cloudRef.set(payload); marquerAttente(false); setSync('cloud'); }
+  catch(e) { marquerAttente(true); setSync('erreur'); }
   writing = false;
   if (again) { again = false; flush(); }
 }
