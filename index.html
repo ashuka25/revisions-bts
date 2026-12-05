@@ -2019,7 +2019,7 @@ function envoiBadge(mid){
 var modal = null, queue = [];
 var envKind = 'cours';
 function openEnvoi(mid, chapTitre, files, kind){
-  if (window.BTSID && window.BTSID.bloqueDepot(mid, kind)) return;
+  if (window.BTSID && window.BTSID.bloqueDepot(mid, kind, files)) return;
   envKind = kind === 'annale' ? 'annale' : 'cours';
   var m = mat(mid);
   if (!m && envKind !== 'annale') return;
